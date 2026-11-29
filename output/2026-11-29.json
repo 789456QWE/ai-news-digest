@@ -1,0 +1,918 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 11:28:52",
+  "sources": [
+    "BBC 中文",
+    "FT 中文网",
+    "Hacker News",
+    "Odaily 星球日报",
+    "TechCrunch",
+    "The Verge",
+    "半岛电视台",
+    "法广中文",
+    "纽约时报中文",
+    "美国之音中文"
+  ],
+  "articles": [
+    {
+      "title": "某新创建地址从币安提取5000枚ZEC，价值362万美元",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540024",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 Lookonchain 监测，某新创建地址 16 小时前从币安提取 5000 枚 ZEC，价值 362 万美元。",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540024?w=600&h=338",
+      "published_at": "2026-11-29 11:26",
+      "timestamp": 1795922765
+    },
+    {
+      "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
+      "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/346a/live/c7ccf1b0-e987-11f1-bc43-953d8962fe8d.jpg",
+      "published_at": "2026-11-29 11:22",
+      "timestamp": 1795922529
+    },
+    {
+      "title": "未实现亏损约13.3亿美元，ALT5 Sigma持有72.8亿枚WLFI",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540023",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 Lookonchain 监测，WLFI 财库公司 ALT5 Sigma 向 BitGo 存入 35.8 亿枚 WLFI，价值 6095 万美元，随后提取相同数量。ALT5 …",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540023?w=600&h=338",
+      "published_at": "2026-11-29 11:20",
+      "timestamp": 1795922452
+    },
+    {
+      "title": "AllianceDAO联创：标普500指数或将冲破8000点，但这可能是本轮牛市最后一涨",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540022",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 AllianceDAO 联创 Qiao Wang 在 X 平台发文表示，他的基准判断是，美股未来至少还将迎来 2 至 3 个月的上涨行情，标普 500 指数可能突破 8000 …",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540022?w=600&h=338",
+      "published_at": "2026-11-29 10:57",
+      "timestamp": 1795921030
+    },
+    {
+      "title": "拉脱维亚央行：欧洲央行体系从未讨论建立比特币储备",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540020",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 拉脱维亚央行副行长 Santa Purgaile 表示，拉脱维亚央行内部及欧洲央行体系从未讨论过建立比特币储备。她称，拉脱维亚属于欧元体系成员国，任何建立比特币储备的举措都必须…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540020?w=600&h=338",
+      "published_at": "2026-11-29 10:50",
+      "timestamp": 1795920616
+    },
+    {
+      "title": "solanadoomer以40倍杠杆做空100枚BTC，仓位价值约592万美元",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540019",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 Onchain Lens 监测，Hyperliquid 交易员 solanadoomer (0xbf7...5d58)以 40 倍杠杆做空 100 枚 BTC，仓位价值约 …",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540019?w=600&h=338",
+      "published_at": "2026-11-29 10:44",
+      "timestamp": 1795920292
+    },
+    {
+      "title": "Anthropic回应Claude刻意破坏用户AI研究工作：属过度谨慎并非蓄意干扰",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540018",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 本周末 Anthropic 一直在回应外界的指责，市场传闻称该公司的对话模型 Claude 会刻意干扰特定类型的工作，Anthropic 传播团队成员 Edwin Arbus …",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540018?w=600&h=338",
+      "published_at": "2026-11-29 10:40",
+      "timestamp": 1795920029
+    },
+    {
+      "title": "请注意 Kmart 购物者 – 音乐播放于商店 PA",
+      "link": "https://www.attentionshoppers.net/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.atentyshopers.net/评论 URL:https://news.ycombinator.com/items?id=5...",
+      "image": "https://www.attentionshoppers.net/assets/og.png",
+      "published_at": "2026-11-29 10:24",
+      "timestamp": 1795919063
+    },
+    {
+      "title": "“白毛股神”Serenity驳斥Leopold AI预测：Neocloud行业投资逻辑仍成立",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540016",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 “白毛股神”Serenity 发文表示，\"AI 股神\" Leopold 旗下基金 Situational Awareness 基于 AI 递归自我改进（RSI）对现货算力租赁价…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540016?w=600&h=338",
+      "published_at": "2026-11-29 10:15",
+      "timestamp": 1795918525
+    },
+    {
+      "title": "澳大利亚劳工在维多利亚州选举中遭遇滑坡失败",
+      "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "反对党自由国家联盟在由88名成员组成的下议院中至少赢得49个席位的L.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VP6NR__v1__MidRes__AustraliaPoliticsVote-1795912930.jpg?resize=1200%2C630",
+      "published_at": "2026-11-29 09:53",
+      "timestamp": 1795917230
+    },
+    {
+      "title": "在阿尔巴尼亚抗议期间,警察纵火",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "学生领导的阿尔巴尼亚反政府抗议活动升级为暴力,示威者发生冲突. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-01.43.28-1795916695.png?resize=1200%2C675",
+      "published_at": "2026-11-29 09:47",
+      "timestamp": 1795916877
+    },
+    {
+      "title": "加密记者Eleanor Terrett质疑WLFI与BitGo的USD1风险管理责任及潜在利益冲突",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540012",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 Fox Business 加密记者 Eleanor Terrett 发文分析 USD1 短暂脱锚事件，指出该事件暴露出 World Liberty Financial 与 US…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540012?w=600&h=338",
+      "published_at": "2026-11-29 09:34",
+      "timestamp": 1795916089
+    },
+    {
+      "title": "电动摩托车打断波兰足球比赛",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "一个投球入侵者,骑着电动摩托车,打断了斯塔洛瓦沃拉的第三层足球比赛. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/wide-thumb-pitch-invader-1795915862.png?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 09:32",
+      "timestamp": 1795915926
+    },
+    {
+      "title": "星球早讯",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540005",
+      "source": "Odaily 星球日报",
+      "summary": "1. WLFI：已将抵押借贷仓位清算价格降至 0.00631 美元，未出售任何 WLFI； 2. Liquid Network 攻击者沉寂近三个月后转移 598.5 枚比特币，价值约 3553 万美元…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540005?w=600&h=338",
+      "published_at": "2026-11-29 09:29",
+      "timestamp": 1795915740
+    },
+    {
+      "title": "质押4年亏损2500万美元，某巨鲸赎回并卖出11106枚ETH",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540010",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据链上分析师余烬监测，某巨鲸 4 年前在 ETH 价格为 4277 美元时从交易所提取并质押 10117 枚 ETH，价值 4327 万美元。4 年后，该巨鲸赎回 11106 …",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540010?w=600&h=338",
+      "published_at": "2026-11-29 09:18",
+      "timestamp": 1795915116
+    },
+    {
+      "title": "维也纳男子反对暴力侵害妇女集会",
+      "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "组织者表示有2500人加入集会,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b6237bdd4-1795908151.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 09:08",
+      "timestamp": 1795914497
+    },
+    {
+      "title": "原声带：伍雷（下）｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪",
+      "link": "https://www.voachinese.com/a/roll-the-tape-wulei-part2-20261128/8228875.html",
+      "source": "美国之音中文",
+      "summary": "一个9岁的小女孩在酒店大堂里突然跑回来，向伍雷深深鞠了一躬，“叔叔 你一定要救救我爸爸，我爸爸是无辜的。”多年过去，这一幕依然让伍雷难以释怀。伍雷， 本名李金星，原本是山东一名收入稳定的公务员，200…",
+      "image": "https://gdb.voanews.com/cee2f4fb-664c-40d5-0f6c-08df3f223b28_tv_b1_w800_h450.jpg",
+      "published_at": "2026-11-29 09:00",
+      "timestamp": 1795914000
+    },
+    {
+      "title": "Aschenbrenner 的情境意识告诉投资者,",
+      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.wsj.com/finance/investing/aschenbrenners-situational-awarement-tells-invest...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.wsj.com%2Ffinance%2Finvesting%2Faschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797?w=600&h=338",
+      "published_at": "2026-11-29 08:57",
+      "timestamp": 1795913827
+    },
+    {
+      "title": "美国能否在萨赫勒恢复影响力?",
+      "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "华盛顿试图重建与军队领导的政府的联系,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2024/03/AP18113333388430-1710657748.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 08:49",
+      "timestamp": 1795913369
+    },
+    {
+      "title": "几乎每件黑色星期五的大事 都还存在",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "summary": "黑色星期五已经过去, 远曰. 几乎都是一样的d...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-11-29 08:29",
+      "timestamp": 1795912158
+    },
+    {
+      "title": "由于地震震动,飞行员命令中止着陆",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "空中交通管制员命令一架三角洲航空的飞机 中止在洛杉矶的降落",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-00.16.00-1795911554.png?resize=1200%2C675",
+      "published_at": "2026-11-29 08:25",
+      "timestamp": 1795911948
+    },
+    {
+      "title": "Lua 作为查询语言",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://remy.wang/blog/lua-ql.html 评论 URL:https://news.ycombinator.com/item?id=5...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fremy.wang%2Fblog%2Flua-ql.html?w=600&h=338",
+      "published_at": "2026-11-29 08:09",
+      "timestamp": 1795910946
+    },
+    {
+      "title": "伊朗战争现场:坦克在霍尔木兹着火,",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "伊朗海军说一艘油轮在... 海峡以东的海上矿井中起火...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 08:00",
+      "timestamp": 1795910447
+    },
+    {
+      "title": "伊朗警告伊拉克不要在边境镇压中成为川普的“工具”。",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "伊拉克###039;非正式过境点是打击石油走私的更广泛运动的一部分。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2026-09-26T165210Z_1293240810_RC23RNAUJ2WO_RTRMADP_3_IRAN-CRISIS-IRAQ-1790471965.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 07:57",
+      "timestamp": 1795910267
+    },
+    {
+      "title": "奇迹般地营救印度尼西亚井眼中的男孩",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "一个12岁的男孩在被困在30米深的河里3个多小时后获救. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/WIDE-THUMB-IINDONESIA-BOY-1795909955.png?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 07:53",
+      "timestamp": 1795910021
+    },
+    {
+      "title": "新纳粹组织通过瑞典首都游行",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "活跃俱乐部以斯德哥尔摩白人男孩的名义活动,走遍斯德哥尔摩的内地. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.25.30-1795908925.png?resize=1200%2C675",
+      "published_at": "2026-11-29 07:37",
+      "timestamp": 1795909031
+    },
+    {
+      "title": "埃尔尼诺洪水袭击秘鲁和厄瓜多尔,迫使救援和疏散",
+      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "自8月以来,厄瓜多尔的洪水已造成至少34人死亡,预报人员警告暴雨会.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b4d4facb5-1795902799.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 06:52",
+      "timestamp": 1795906341
+    },
+    {
+      "title": "显示 HN: Peat,是尼昂无服务器的叉子 Postgres,位于Postgres 18和19上",
+      "link": "https://github.com/Zabaca/peat",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://github.com/Zabaca/peat 评论 URL:https://news.ycombinator.com/item?id=50682.......",
+      "image": "https://opengraph.githubassets.com/613ca0965c625f515681771433bd2837a6884fada121845e84cb8fd04f790484/Zabaca/peat",
+      "published_at": "2026-11-29 06:39",
+      "timestamp": 1795905560
+    },
+    {
+      "title": "国民党守住双北 民进党夺走台中",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%8C%E5%8C%97-%E6%B0%91%E8%BF%9B%E5%85%9A%E5%A4%BA%E8%B5%B0%E5%8F%B0%E4%B8%AD",
+      "source": "法广中文",
+      "summary": "台湾本次地方选举，因受民进党台北市长候选人沈伯洋带动的“洋流”效应激荡，加之一些民调烘托，舆情风雨飘摇，在野的国民党执政的台北和新北两市似摇摇欲坠，结果，国民党守住台北和新北，蒋万安成功连任，沈伯洋坦…",
+      "image": "https://s.rfi.fr/media/display/c8f90ed0-eaa3-11f1-ba58-174dac1c1bf0/w:1024/p:16x9/TAIWAN-PUMA-SHEN-CHIANG-WAN-AN.jpg",
+      "published_at": "2026-11-29 06:33",
+      "timestamp": 1795905197
+    },
+    {
+      "title": "据报道,伊朗在针对美国的军事行动中使用了Starlink.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "summary": "听起来SpaceX首席执行官埃隆·穆斯克发现后并不高兴.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+      "published_at": "2026-11-29 06:28",
+      "timestamp": 1795904881
+    },
+    {
+      "title": "PocketBase 已经从 GitHub 移动",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://github.com/petbase/petbase/issues/7872 评论 URL:https://news.ycombin...",
+      "image": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872",
+      "published_at": "2026-11-29 06:12",
+      "timestamp": 1795903935
+    },
+    {
+      "title": "\" GTA:西岸版 \" 展示了巴勒斯坦人的生活现实",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "讽刺的是,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 06:01",
+      "timestamp": 1795903283
+    },
+    {
+      "title": "联合国报告员阿尔巴内塞在哥斯达黎加传讯后抵达墨西哥",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "弗朗西斯卡 Albanese抵达墨西哥时, 支持者挥舞着巴勒斯坦国旗,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-21.55.48-1795903043.png?resize=1200%2C675",
+      "published_at": "2026-11-29 06:00",
+      "timestamp": 1795903222
+    },
+    {
+      "title": "缅甸军方三天空袭致约60人死亡",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261128-%E7%BC%85%E7%94%B8%E5%86%9B%E6%96%B9%E4%B8%89%E5%A4%A9%E7%A9%BA%E8%A2%AD%E8%87%B4%E7%BA%A660%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "source": "法广中文",
+      "summary": "缅甸军方三天内对反对派活动地区发动多次空袭，造成约60人死亡，其中至少30人于周六(11月28日）遇难。当天遇袭地点包括一处正在举行婚礼的民宅和一座市场。",
+      "image": "https://s.rfi.fr/media/display/90f00a84-eb75-11f1-8008-1991d4929b54/w:1024/p:16x9/2026-11-25T010404Z-1262242866-RC248OAF7TUT-RTRMADP-3-MYANMAR-LANDMINES.jpg",
+      "published_at": "2026-11-29 05:49",
+      "timestamp": 1795902565
+    },
+    {
+      "title": "显示 HN: Vendetta, 每日 Venn 图解关于真实世界数据的谜题",
+      "link": "https://trost.co/venndetta/",
+      "source": "Hacker News",
+      "summary": "嗨,HN - 我做了一个小的每天的谜题/trivia/ 现实世界的知识游戏,在那里你必须拖Venn...",
+      "image": "https://trost.co/og-venndetta.png",
+      "published_at": "2026-11-29 05:47",
+      "timestamp": 1795902433
+    },
+    {
+      "title": "法国多地数万人上街 呼吁制止针对女性的暴力",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261128-%E6%B3%95%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%95%B0%E4%B8%87%E4%BA%BA%E4%B8%8A%E8%A1%97-%E5%91%BC%E5%90%81%E5%88%B6%E6%AD%A2%E9%92%88%E5%AF%B9%E5%A5%B3%E6%80%A7%E7%9A%84%E6%9A%B4%E5%8A%9B",
+      "source": "法广中文",
+      "summary": "法国数万人周六(11月28日）在巴黎、里昂、马赛等地举行游行，反对针对女性的暴力。自9月底以来，法国多地接连举行游行，要求为高中和大学增加资源，并维护民众购买力和公共服务。近几周，示威人数总体下降。",
+      "image": "https://s.rfi.fr/media/display/d915efda-eb3f-11f1-b6c9-1991d4929b54/w:1024/p:16x9/2026-11-28T131612Z-448377214-RC2ZWOAFE2XA-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "published_at": "2026-11-29 05:43",
+      "timestamp": 1795902234
+    },
+    {
+      "title": "了解真相的重要性",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://blog.jsbarretto.com/post/understanding 评论 URL:https://news.ycombinator.c...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fblog.jsbarretto.com%2Fpost%2Funderstanding?w=600&h=338",
+      "published_at": "2026-11-29 05:41",
+      "timestamp": 1795902096
+    },
+    {
+      "title": "数以百计的移民在48小时内到达希腊岛,",
+      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "在不到24小时的时间内, 数百人在克里特岛和加夫多斯岛外的海上获救, 据希腊公司说...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b319c-1795895708.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 05:34",
+      "timestamp": 1795901647
+    },
+    {
+      "title": "法英等八国敦促巴勒斯坦明年第一季度举行总统和立法选举",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261128-%E6%B3%95%E8%8B%B1%E7%AD%89%E5%85%AB%E5%9B%BD%E6%95%A6%E4%BF%83%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E6%98%8E%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E4%B8%BE%E8%A1%8C%E6%80%BB%E7%BB%9F%E5%92%8C%E7%AB%8B%E6%B3%95%E9%80%89%E4%B8%BE",
+      "source": "法广中文",
+      "summary": "法国、英国等八国周六（11月28日）发表联合声明，敦促巴勒斯坦民族权力机构于“2027年第一季度”举行总统和立法选举，指出“重振巴勒斯坦民主与维护两国方案密不可分”。",
+      "image": "https://s.rfi.fr/media/display/51d54898-eb73-11f1-b68e-f9cf020caef6/w:1024/p:16x9/2026-11-10T100205Z-1463313743-RC2XKOAWPDMM-RTRMADP-3-G7-FOREIGN.jpg",
+      "published_at": "2026-11-29 05:33",
+      "timestamp": 1795901601
+    },
+    {
+      "title": "内塔尼亚胡将与反对派领导人艾森科特就组阁展开谈判",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261128-%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%B0%86%E4%B8%8E%E5%8F%8D%E5%AF%B9%E6%B4%BE%E9%A2%86%E5%AF%BC%E4%BA%BA%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E7%BB%84%E9%98%81%E5%B1%95%E5%BC%80%E8%B0%88%E5%88%A4",
+      "source": "法广中文",
+      "summary": "以色列即将卸任的总理内塔尼亚胡所属的利库德集团周六（11月28日）宣布，内塔尼亚胡将于周日上午会见其主要政治对手、中间派人士艾森科特，就组建新政府举行谈判。在内塔尼亚胡提出，如果双方就轮流担任总理、共…",
+      "image": "https://s.rfi.fr/media/display/b65863d2-eb72-11f1-b6ef-f9cf020caef6/w:1024/p:16x9/2026-11-23T132513Z-542059033-RC2PTOAOCMCD-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU.jpg",
+      "published_at": "2026-11-29 05:29",
+      "timestamp": 1795901340
+    },
+    {
+      "title": "台湾地方选举：民进党赢得10县市 国民党守住台北",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B0%91%E8%BF%9B%E5%85%9A%E8%B5%A2%E5%BE%9710%E5%8E%BF%E5%B8%82-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%B0%E5%8C%97",
+      "source": "法广中文",
+      "summary": "台湾九合一地方选举周日（11月29日）凌晨完成开票。执政的民进党拿下10个县市，席次较四年前翻倍，并夺回台湾人口第二多的城市台中。在野的国民党赢得11个县市，继续掌握台北、新北和桃园。备受关注的台北市…",
+      "image": "https://s.rfi.fr/media/display/2e3c1ba6-eb72-11f1-b5eb-77d069279b82/w:1024/p:16x9/2026-11-28T132541Z-406535505-RC2ZWOA7YYK0-RTRMADP-3-TAIWAN-ELECTION.jpg",
+      "published_at": "2026-11-29 05:25",
+      "timestamp": 1795901114
+    },
+    {
+      "title": "基辅无惧开辟新战线 欧洲国家举棋不定",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A",
+      "source": "法广中文",
+      "summary": "乌克兰近日在波罗的海和地中海袭击了俄罗斯船只，甚至将行动范围扩大到了利比亚的班加西港。面对这一新的局势升级，欧洲各国在支持与担忧之间举棋不定。",
+      "image": "https://s.rfi.fr/media/display/e5d97816-e76d-11f1-936a-ebb478925cf0/w:1024/p:16x9/2026-11-23T115758Z-337817518-RC2MTOAAMCKX-RTRMADP-3-UKRAINE-CRISIS-SHIPS-LIBYAN-ARMY.jpg",
+      "published_at": "2026-11-29 05:18",
+      "timestamp": 1795900729
+    },
+    {
+      "title": "显示 HN: Archive95, 早期网络的独立档案",
+      "link": "https://archive95.net/",
+      "source": "Hacker News",
+      "summary": "嗨,我叫伊恩 我是Archive95的创造者和唯一的开发者 一个有如此...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Farchive95.net%2F?w=600&h=338",
+      "published_at": "2026-11-29 05:17",
+      "timestamp": 1795900671
+    },
+    {
+      "title": "Govee的智能户外灯光 正好在节日前关闭了30%",
+      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "如果你开始为假期装饰,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "published_at": "2026-11-29 05:15",
+      "timestamp": 1795900500
+    },
+    {
+      "title": "德国财团向中国发起原材料争夺战",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%BE%B7%E5%9B%BD%E8%B4%A2%E5%9B%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%8F%91%E8%B5%B7%E5%8E%9F%E6%9D%90%E6%96%99%E4%BA%89%E5%A4%BA%E6%88%98",
+      "source": "法广中文",
+      "summary": "据德国《焦点》周刊报道，中国利用其在原材料出口领域的市场主导地位，对西方工业施加压力。如今，一个新的德国工业联盟希望改变这一局面。德国多个大型工业协会决定联合起来，自主掌控德国的原材料采购。这些协会包…",
+      "image": "https://s.rfi.fr/media/display/0d295d9c-7e36-11f1-812b-005056a90284/w:1024/p:16x9/2026-06-18T161917Z-799133351-RC2E2DALHBVM-RTRMADP-3-BMW-OUTLOOK-CHAIRMAN-CHINA.jpg",
+      "published_at": "2026-11-29 05:07",
+      "timestamp": 1795900068
+    },
+    {
+      "title": "Werner Vogels的技术预测 2027年及以后",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.allthingsdistribed.com/2026/11/tech-progres-for 2027-和-beyond.html.",
+      "image": "https://www.allthingsdistributed.com/images/2027-predictions-header-a.png",
+      "published_at": "2026-11-29 04:47",
+      "timestamp": 1795898858
+    },
+    {
+      "title": "西班牙50年来首次在右翼投票吗?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "在欧洲左翼政治的最后堡垒之一,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795896388.jpg?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 04:47",
+      "timestamp": 1795898854
+    },
+    {
+      "title": "Anthropic否认Claude「训练破坏工作」,",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "summary": "Anthropic一直试图解决关于公司聊天员Claude正在破坏cer的指控.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+      "published_at": "2026-11-29 04:45",
+      "timestamp": 1795898700
+    },
+    {
+      "title": "阿富汗学校被致命的爆炸震撼",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "至少有10名学生在阿富汗库纳尔的校外爆炸中丧生,110人受伤。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795898477.jpg?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 04:41",
+      "timestamp": 1795898484
+    },
+    {
+      "title": "黑客侵入了美国空军云计算系统，但是核心部分据报未受影响",
+      "link": "https://www.voachinese.com/a/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted-20261128/8228983.html",
+      "source": "美国之音中文",
+      "summary": "根据多家媒体报道，美国空军的云计算系统今年稍早曾遭到黑客入侵。而白宫国家安全委员会和国土安全委员会目前正在对这一事件展开调查，以便确保未来能够及时发现并应对各类网络威胁。",
+      "image": "https://gdb.voanews.com/9b1726e9-4b54-47c4-a6da-2a7a2bbe8132_w800_h450.jpg",
+      "published_at": "2026-11-29 04:24",
+      "timestamp": 1795897461
+    },
+    {
+      "title": "显示HN:我做了一个小型的SFO现场复制品",
+      "link": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "summary": "嘿,大家来! 在过去的几周里,我一直在研究一个在浏览器中运行的SFO的微小复制品. .",
+      "image": "https://tinysfo.com/og-takeoff.jpg",
+      "published_at": "2026-11-29 04:19",
+      "timestamp": 1795897177
+    },
+    {
+      "title": "一个技术少女的黑色星期五指南",
+      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "source": "The Verge",
+      "summary": "你可能注意到了The Verge产品摄影中一些 尖端的印刷钉子,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-11-29 04:15",
+      "timestamp": 1795896900
+    },
+    {
+      "title": "Gmail \"发送为\" 2027年1月结束",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing URL:htt...",
+      "image": "https://emailfa.st/og.png",
+      "published_at": "2026-11-29 04:07",
+      "timestamp": 1795896457
+    },
+    {
+      "title": "人们为史莱克5的新面貌而生气",
+      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "source": "The Verge",
+      "summary": "今早在X上发布了一个新的Shrek 5调戏机,许多粉丝对调戏并不兴奋......",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200",
+      "published_at": "2026-11-29 04:04",
+      "timestamp": 1795896297
+    },
+    {
+      "title": "语言建模是压缩 [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://proceedings.iclr.cc/paper files/paper/2024/files/3cbf627fa24fb6cb576e04e689b9428...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fproceedings.iclr.cc%2Fpaper_files%2Fpaper%2F2024%2Ffile%2F3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf?w=600&h=338",
+      "published_at": "2026-11-29 04:03",
+      "timestamp": 1795896192
+    },
+    {
+      "title": "前部长在巴拉圭最新的Ueno银行倒闭事件中被捕",
+      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "一名前经济部长被拘留,被控与巴拉圭有联系的金融犯罪;c.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1f8f13bac-1795891087.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 03:17",
+      "timestamp": 1795893430
+    },
+    {
+      "title": "Birdbuddy最新的智能供养商仍以低廉的黑色星期五价格维生。",
+      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "如果你一直想知道哪位游客经常来你的后院,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6206-1.jpeg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-11-29 03:15",
+      "timestamp": 1795893300
+    },
+    {
+      "title": "蒋万安连任台北市长 稳握竞逐总统大位入场券",
+      "link": "https://www.voachinese.com/a/chiang-wan-an-secures-eligibility-to-run-for-president-20261128/8228974.html",
+      "source": "美国之音中文",
+      "summary": "台湾“九合一选举”落幕，台北市长蒋万安在惊涛骇浪的“洋流”冲击下，以超过10万票差距顺利连任，保住了未来挑战总统大位的门票。",
+      "image": "https://gdb.voanews.com/3cfc61c8-2a06-48d9-a29f-b9920a4ff0a3_w800_h450.jpg",
+      "published_at": "2026-11-29 03:14",
+      "timestamp": 1795893278
+    },
+    {
+      "title": "三星正在测试一个改变你已经拍摄的照片角度的特性",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "summary": "Android Authority在Beta中为One UI 9.5找到了代码,提到一个叫做重构的功能,这个...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.741906587151%2C100%2C78.516186825698&amp;w=1200",
+      "published_at": "2026-11-29 02:54",
+      "timestamp": 1795892098
+    },
+    {
+      "title": "内塔尼亚胡提议与Gadi Eisenkot轮流担任以色列总理",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "希望艾森科特和看守领导人内塔尼亚胡同意举行联合会谈. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af59859b365e-1794480217_7d04da-1795858876.jpg?resize=1200%2C630&amp;quality=80",
+      "published_at": "2026-11-29 02:48",
+      "timestamp": 1795891732
+    },
+    {
+      "title": "美国民权团体质疑ICE传票攻击言论",
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "ACLU诉讼声称传票侵犯第一修正案的权利,以匿名异议者为对象o.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1730892cd-1795888944.jpg?resize=1920%2C1289",
+      "published_at": "2026-11-29 02:27",
+      "timestamp": 1795890442
+    },
+    {
+      "title": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
+      "link": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f984/live/872c4910-eb55-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": "2026-11-29 02:21",
+      "timestamp": 1795890065
+    },
+    {
+      "title": "显示 HN: Pippin – 从任何设备发送您的代理",
+      "link": "https://pippin.chat",
+      "source": "Hacker News",
+      "summary": "嗨,伙计们,做了一个快速的方式 消息你的特工 当你出去和左右。 你可以建立一个房间,...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpippin.chat?w=600&h=338",
+      "published_at": "2026-11-29 02:17",
+      "timestamp": 1795889878
+    },
+    {
+      "title": "您可以在 Nimble 的 1万 分表上省下 20 元 现在电源库",
+      "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "尼姆布尔的10000mAhSharePower便携式充电机是Tubaml。",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nimble-sharepower-charger.png?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-11-29 02:15",
+      "timestamp": 1795889700
+    },
+    {
+      "title": "俄罗斯和乌克兰打击能源基础设施,因为袭击造成10人死亡",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "俄烏克蘭-烏克蘭的攻擊更加频繁和杂交,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 02:06",
+      "timestamp": 1795889170
+    },
+    {
+      "title": "乌克兰无人机蜂拥飞向俄罗斯，俄声称击落数量接近纪录",
+      "link": "https://www.voachinese.com/a/russia-says-it-downed-1-246-ukrainian-drones-overnight-20261128/8228960.html",
+      "source": "美国之音中文",
+      "summary": "俄罗斯国防部星期六(11月28日)上午表示，其部队在夜间击落了1246架乌克兰无人机--这是自俄乌战争爆发以来报告的最高数字之一。俄方未透露乌克兰总共发射了多少架无人机，也未说明其中有多少架成功抵达目…",
+      "image": "https://gdb.voanews.com/3d678817-f69b-4c7d-849b-76047aec43ad_w800_h450.jpg",
+      "published_at": "2026-11-29 01:55",
+      "timestamp": 1795888507
+    },
+    {
+      "title": "M 5.0级地震 -- -- 加利福尼亚州曼哈顿海滩5公里",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/ 执行评论 URL:ht.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fearthquake.usgs.gov%2Fearthquakes%2Feventpage%2Fci41581136%2Fexecutive?w=600&h=338",
+      "published_at": "2026-11-29 01:53",
+      "timestamp": 1795888433
+    },
+    {
+      "title": "OpenAI的新反诉指责苹果公司「非法压抑卖家」,",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "summary": "苹果今年夏天起诉OpenAI后,OpenAI已经用自己的反服还击.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+      "published_at": "2026-11-29 01:46",
+      "timestamp": 1795888007
+    },
+    {
+      "title": "据报数十人在缅甸一系列空袭中丧生",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "一个婚礼、学校、修道院、市场和流离失所者营地遭到轰炸。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 01:29",
+      "timestamp": 1795886968
+    },
+    {
+      "title": "你可以拿一个像素11 Pro 对于什么旗舰手机过去的成本",
+      "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "在RAM危机之前,你可以得到一个新的,高端手机 远远低于1000美元。 这些天是去...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.731298651824%2C100%2C78.537402696352&amp;w=1200",
+      "published_at": "2026-11-29 01:15",
+      "timestamp": 1795886100
+    },
+    {
+      "title": "计算机疾病(2020年)",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://blog.adale果.com/2020/01/13/richard-feynman-on-computer-disease/ 评论 URL:......",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fblog.adafruit.com%2F2020%2F01%2F13%2Frichard-feynman-on-computer-disease%2F?w=600&h=338",
+      "published_at": "2026-11-29 01:12",
+      "timestamp": 1795885945
+    },
+    {
+      "title": "巴基斯坦对斯里兰卡:ACC男子亚洲杯升起球队2026 – 球队,开始时间",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "持牌者和创纪录的三连胜巴基斯坦在ACC亚洲杯R中面临两连胜的斯里兰卡. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=1553%2C1080&amp;quality=80",
+      "published_at": "2026-11-29 01:07",
+      "timestamp": 1795885664
+    },
+    {
+      "title": "Spurs-Lakers:被风扇推开的Doncic,安全干预作为腕带抛出",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "Luka Doncic被球迷推开 安全人员在San Antonio Spurs比赛后 随手带掷掷球",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26332557160737-1795884104.jpg?resize=1920%2C1440",
+      "published_at": "2026-11-29 01:05",
+      "timestamp": 1795885547
+    },
+    {
+      "title": "布伦特福德曼彻斯特联队4比0负于波切蒂诺的恐怖主场首秀",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "莫里西奥·波切蒂诺(Mauricio Pochettino)在布伦特福德在总理莱格(Leag)离开曼联时,忍受着一场噩梦\"老特拉福德\"的首秀.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2307259382-1795886446.jpg?resize=1200%2C675",
+      "published_at": "2026-11-29 01:00",
+      "timestamp": 1795885258
+    },
+    {
+      "title": "这个新的体育应用是专门为女性运动设计的",
+      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "source": "TechCrunch",
+      "summary": "一个新的体育应用正在寻求改变粉丝参与女性运动的方式——没有真钱g.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562",
+      "published_at": "2026-11-29 00:43",
+      "timestamp": 1795884219
+    },
+    {
+      "title": "要求美国停止对以色列的军事援助的广告被NBC放弃:报道",
+      "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "IMEU政策计划告诉半岛电视台,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906",
+      "published_at": "2026-11-29 00:43",
+      "timestamp": 1795884181
+    },
+    {
+      "title": "以下是其他Verge读者在黑色星期五购买的东西:",
+      "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "source": "The Verge",
+      "summary": "我们报导了很多协议,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/xteink3_1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.717271201674%2C100%2C78.565457596651&amp;w=1200",
+      "published_at": "2026-11-29 00:17",
+      "timestamp": 1795882625
+    },
+    {
+      "title": "据报道,警方在印度Meta办事处外对抗议者开水炮",
+      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "source": "The Verge",
+      "summary": "印度哈里亚纳邦警方对来自反对派的抗议者发动水炮攻击.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-11-29 00:04",
+      "timestamp": 1795881887
+    },
+    {
+      "title": "暗中贬低模型的能力就是破坏",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://twitter.com/TimSweeneyEpic/status/212682647862862063 评论 URL:https://new...",
+      "image": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+      "published_at": "2026-11-28 23:55",
+      "timestamp": 1795881354
+    },
+    {
+      "title": "高市称将果断强化安保政策，但日本五年防卫费却拟压缩至低于60万亿日元，引发美方与执政联盟不满",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E9%AB%98%E5%B8%82%E7%A7%B0%E5%B0%86%E6%9E%9C%E6%96%AD%E5%BC%BA%E5%8C%96%E5%AE%89%E4%BF%9D%E6%94%BF%E7%AD%96%EF%BC%8C%E4%BD%86%E6%97%A5%E6%9C%AC%E4%BA%94%E5%B9%B4%E9%98%B2%E5%8D%AB%E8%B4%B9%E5%8D%B4%E6%8B%9F%E5%8E%8B%E7%BC%A9%E8%87%B3%E4%B8%8D%E5%88%B060%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83%EF%BC%8C%E5%BC%95%E5%8F%91%E7%BE%8E%E6%96%B9%E4%B8%8E%E6%89%A7%E6%94%BF%E8%81%94%E7%9B%9F%E5%9D%87%E8%A1%A8%E4%B8%8D%E6%BB%A1",
+      "source": "法广中文",
+      "summary": "综合共同社等多家日本媒体报道，日本首相高市早苗就计划于年内修订的三份安全保障相关文件表示，将“果断作出必要决断”修订安保三文件。然而，另有消息指出，日本政府已开始协调，计划在新版安全保障相关三份核心文…",
+      "image": "https://s.rfi.fr/media/display/175532f2-e4dc-11f1-b7c0-13439ca2fe89/w:1024/p:16x9/AP26323093222172.jpg",
+      "published_at": "2026-11-28 23:38",
+      "timestamp": 1795880284
+    },
+    {
+      "title": "台湾九合一地方选举结果揭晓，执政的民进党有新斩获，但在野的国民党守住台北市",
+      "link": "https://www.voachinese.com/a/taiwan-ruling-party-made-gains-in-local-elections-while-kmt-holds-on-to-taipei-20261128/8228929.html",
+      "source": "美国之音中文",
+      "summary": "紧张激烈的台湾九合一地方选举星期六(11月28日)投票结束后，开票结果已陆续出炉。遭北京口诛笔伐的执政党民主进步党(DPP)在此次选举中有新的斩获，但在野的中国国民党(KMT)经过一番异常激烈的角逐仍…",
+      "image": "https://gdb.voanews.com/afa0fcc5-9f25-471d-a57f-0230cdc312ed_w800_h450.jpg",
+      "published_at": "2026-11-28 23:27",
+      "timestamp": 1795879647
+    },
+    {
+      "title": "物理突破模拟器",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://pages.ethanmdavidson.com/ai-physics-突破评论 URL:https://news.yco...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpages.ethanmdavidson.com%2Fai-physics-breakthrough?w=600&h=338",
+      "published_at": "2026-11-28 22:52",
+      "timestamp": 1795877565
+    },
+    {
+      "title": "彭博：在与黄乐有密切关联的中国数据中心内，首次发现英伟达最先进的Blackwell芯片",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%BD%AD%E5%8D%9A-%E5%9C%A8%E4%B8%8E%E9%BB%84%E4%B9%90%E6%9C%89%E5%AF%86%E5%88%87%E5%85%B3%E8%81%94%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%86%85%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%8F%91%E7%8E%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%80%E5%85%88%E8%BF%9B%E7%9A%84blackwell%E8%8A%AF%E7%89%87",
+      "source": "法广中文",
+      "summary": "彭博社周五（11月27日）披露，在上海一座与黄乐及Megaspeed有关联的数据中心里，发现了由两家中国企业部署了英伟达最先进的Blackwell系列芯片产品，而在没有美国政府许可的情况下，向中国出口…",
+      "image": "https://s.rfi.fr/media/display/459a65c0-df6d-11f1-a5b5-3f371022a770/w:1024/p:16x9/2026-11-09T115214Z-950371170-RC2AKOA0JNIJ-RTRMADP-3-NVIDIA-PROBE-CEO.jpg",
+      "published_at": "2026-11-28 22:19",
+      "timestamp": 1795875546
+    },
+    {
+      "title": "为什么停在埃马克斯? 本地应用程序或Clojure的 AI 程序",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://github.com/RiccardoSottini/AffrescoUI 互联网档案馆的存檔,存档日期2013-12-21. 评论 URL:https://news.ycombinator.co...",
+      "image": "https://opengraph.githubassets.com/1f05b253741ba496cb72ce7e4bbb253981d4d862cf1e6c96a6015e343a221d62/RiccardoSottini/AffrescoUI",
+      "published_at": "2026-11-28 22:09",
+      "timestamp": 1795874979
+    },
+    {
+      "title": "Sakana AI的CEO说,它的本土模式比日本的国家安全还重要。",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "summary": "Sakana AI旨在用本土的AI模型加强日本的工业竞争力.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+      "published_at": "2026-11-28 22:00",
+      "timestamp": 1795874400
+    },
+    {
+      "title": "台湾地方选举：沈伯洋承认在台北市长选举中败选",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%89%BF%E8%AE%A4%E5%9C%A8%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E4%B8%BE%E4%B8%AD%E8%B4%A5%E9%80%89",
+      "source": "法广中文",
+      "summary": "民进党台北市长候选人沈伯洋周六（11月28日）承认败选，输给了国民党候选人蒋万安。根据初步结果，在台湾六个直辖市中，执政的民进党与国民党可能各自赢得三个市长席位。民进党预计将重新夺回台湾第二大城市、人…",
+      "image": "https://s.rfi.fr/media/display/f07fbde0-e8ba-11f1-8d81-29d00e23de9a/w:1024/p:16x9/2026-11-05T135412Z-299363810-RC2CHOAA8XTM-RTRMADP-3-TAIWAN-ELECTION-SHEN.jpg",
+      "published_at": "2026-11-28 20:17",
+      "timestamp": 1795868261
+    },
+    {
+      "title": "GGUF LLM 模式, 带有隐藏的恶意软件,",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://malspark.com/blog/malicious-gguf-models-hugging-face/ 评论 URL:https://new...",
+      "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+      "published_at": "2026-11-28 19:57",
+      "timestamp": 1795867024
+    },
+    {
+      "title": "Audible 取消购买的音频簿的下载选项",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "summary": "条款 URL:https://consumerrights.wiki/w/Audible removes download option  for cessed autiobooks. [永久失效連結] 互联网档案馆的存檔,存档日期2014-07-02.",
+      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "published_at": "2026-11-28 19:51",
+      "timestamp": 1795866687
+    },
+    {
+      "title": "从女性主义书店到酷儿影展 在中国谈性别为什么越来越难？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20261128-%E4%BB%8E%E5%A5%B3%E6%80%A7%E4%B8%BB%E4%B9%89%E4%B9%A6%E5%BA%97%E5%88%B0%E9%85%B7%E5%84%BF%E5%BD%B1%E5%B1%95-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%B0%88%E6%80%A7%E5%88%AB%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%9A%BE",
+      "source": "法广中文",
+      "summary": "近一个月来，中国多名关注性别议题的人士与相关活动接连传出遭到官方施压。 11月上旬，成都一家女性主义书店店主遭警方带往派出所问话。另一名经营女性阅读笔记公众号的作者，父亲也因她的文章被妇女联合会约谈。…",
+      "image": "https://s.rfi.fr/media/display/3df98714-eb08-11f1-88ae-81bc2b1dcd65/w:1024/p:16x9/AP26305459477469.jpg",
+      "published_at": "2026-11-28 19:35",
+      "timestamp": 1795865705
+    },
+    {
+      "title": "选举风云：西班牙左右阵营角力，台湾面临外部干预挑战",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261128-%E9%80%89%E4%B8%BE%E9%A3%8E%E4%BA%91-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%B7%A6%E5%8F%B3%E9%98%B5%E8%90%A5%E8%A7%92%E5%8A%9B%EF%BC%8C%E5%8F%B0%E6%B9%BE%E9%9D%A2%E4%B8%B4%E5%A4%96%E9%83%A8%E5%B9%B2%E9%A2%84%E6%8C%91%E6%88%98",
+      "source": "法广中文",
+      "summary": "法国媒体周六关注了多个不同领域的新闻，从欧洲的政治局势，到亚洲的选举与信息安全，再到法国国内的经济形势。今天我们将重点介绍三则报道：西班牙大选中右翼与极右翼联盟的崛起、台湾地方选举面临的外部干预风险，…",
+      "image": "https://s.rfi.fr/media/display/3fb5adfe-eb11-11f1-bb4f-174dac1c1bf0/w:1024/p:16x9/2026-11-28T034516Z-1981981221-RC2OWOAKSTET-RTRMADP-3-TAIWAN-ELECTION.jpg",
+      "published_at": "2026-11-28 19:34",
+      "timestamp": 1795865676
+    },
+    {
+      "title": "台湾九合一大选陆续开票中 备受瞩目双北市长选战拉锯由蒋万安与李四川领先",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261128-%E5%8F%B0%E6%B9%BE%E4%B9%9D%E5%90%88%E4%B8%80%E5%A4%A7%E9%80%89%E9%99%86%E7%BB%AD%E5%BC%80%E7%A5%A8%E4%B8%AD-%E5%A4%87%E5%8F%97%E7%9E%A9%E7%9B%AE%E5%8F%8C%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E6%88%98%E6%8B%89%E9%94%AF%E7%94%B1%E8%92%8B%E4%B8%87%E5%AE%89%E4%B8%8E%E6%9D%8E%E5%9B%9B%E5%B7%9D%E9%A2%86%E5%85%88",
+      "source": "法广中文",
+      "summary": "目前，全台1.8万多处投开票所正陆续开票中。不过，目前已有四位国民党候选人自行宣布当选。最受瞩目的双北市长选战开票初期均呈现拉锯战，目前由寻求连任的台北市长蒋万安与国民党新北市长候选人李四川暂居领先。",
+      "image": "https://s.rfi.fr/media/display/d93cd77a-eb1d-11f1-97c2-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T093740Z-209598235-RC2WWOAFX8K6-RTRMADP-3-TAIWAN-ELECTION.jpg",
+      "published_at": "2026-11-28 19:21",
+      "timestamp": 1795864891
+    },
+    {
+      "title": "欧盟议会要求释放澳门民主派人士，中国表示强烈反对",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261128-%E6%AC%A7%E7%9B%9F%E8%AE%AE%E4%BC%9A%E8%A6%81%E6%B1%82%E9%87%8A%E6%94%BE%E6%BE%B3%E9%97%A8%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%BC%BA%E7%83%88%E5%8F%8D%E5%AF%B9",
+      "source": "法广中文",
+      "summary": "中国与欧盟之间再因澳门人权问题出现外交争议。中国驻欧盟使团周五表示，坚决反对欧洲议会通过的一项决议。该决议要求澳门民主派人士、前立法会议员区锦新立即获得无条件释放。",
+      "image": "https://s.rfi.fr/media/display/a09f2db8-dac0-11f1-952c-bf1914cabd52/w:1024/p:16x9/AP25212246808144-1.jpg",
+      "published_at": "2026-11-28 18:01",
+      "timestamp": 1795860111
+    },
+    {
+      "title": "梅朗雄：若当选法国总统，将立即重启与中国对话，并拒绝“帮助美国人与中国人开战”",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E6%A2%85%E6%9C%97%E9%9B%84-%E8%8B%A5%E8%B5%A2%E5%BE%97%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%EF%BC%8C%E5%B0%86%E7%AB%8B%E5%8D%B3%E9%87%8D%E5%90%AF%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%AF%B9%E8%AF%9D%EF%BC%8C%E5%B9%B6%E6%8B%92%E7%BB%9D-%E5%B8%AE%E5%8A%A9%E7%BE%8E%E5%9B%BD%E4%BA%BA%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BC%80%E6%88%98",
+      "source": "法广中文",
+      "summary": "法国极左翼政党“不屈法国”（LFI）的领导人梅朗雄周五（11月27日）在柏林表示，如果赢得总统选举，他将“立即”启动与中国的对话，并拒绝“帮助美国人与中国人开战”。",
+      "image": "https://s.rfi.fr/media/display/1a5d81c2-dd00-11f1-ab6b-695cb59fade5/w:1024/p:16x9/2026-11-07T194916Z-2032002889-RC24JOAJGVRQ-RTRMADP-3-FRANCE-POLITICS-MELENCHON.jpg",
+      "published_at": "2026-11-28 17:22",
+      "timestamp": 1795857769
+    },
+    {
+      "title": "韩国情报部门：密切关注金正恩可能访华的各种动态",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E9%9F%A9%E5%9B%BD%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E5%AF%86%E5%88%87%E5%85%B3%E6%B3%A8%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%AF%E8%83%BD%E8%AE%BF%E5%8D%8E%E7%9A%84%E5%90%84%E7%A7%8D%E5%8A%A8%E6%80%81",
+      "source": "法广中文",
+      "summary": "韩国情报部门周六（11月28日）表示，在媒体报道称朝鲜领导人金正恩可能访问中国之后，有关方面正“密切关注与此相关的各种动态”。韩国广播公司（KBS）援引一名不愿透露姓名的外交消息人士报道称，中国国家主…",
+      "image": "https://s.rfi.fr/media/display/1cb216ea-e8c2-11f1-a623-81da3ab2acbb/w:1024/p:16x9/000-Hkg8643090.jpg",
+      "published_at": "2026-11-28 17:13",
+      "timestamp": 1795857209
+    },
+    {
+      "title": "台湾民众投票之际，中国派遣军机活动，不断维持军事压力",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E6%B0%91%E4%BC%97%E6%8A%95%E7%A5%A8%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%B4%BE%E9%81%A3%E5%86%9B%E6%9C%BA%E6%B4%BB%E5%8A%A8%EF%BC%8C%E4%B8%8D%E6%96%AD%E7%BB%B4%E6%8C%81%E5%86%9B%E4%BA%8B%E5%8E%8B%E5%8A%9B",
+      "source": "法广中文",
+      "summary": "台湾地方选举当天，在民众周六（11月28日）前往投票站投票之际，中国在台湾周边部署了军用飞机。此次竞选活动主要围绕交通、环境等民生议题展开。尽管预计于当晚稍早公布的选举结果不会直接影响台湾对中国的政策…",
+      "image": "https://s.rfi.fr/media/display/e61d9cc2-ea46-11f1-8275-f9cf020caef6/w:1024/p:16x9/2026-11-27T052153Z-1042761243-RC22WOATAL6Q-RTRMADP-3-TAIWAN-ELECTION.jpg",
+      "published_at": "2026-11-28 17:00",
+      "timestamp": 1795856420
+    },
+    {
+      "title": "俄罗斯官媒公布被拘留的日本记者妻子手记  记者可能将被释放",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261128-%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%98%E5%AA%92%E5%85%AC%E5%B8%83%E8%A2%AB%E6%8B%98%E7%95%99%E7%9A%84%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85%E5%A6%BB%E5%AD%90%E6%89%8B%E8%AE%B0-%E8%AE%B0%E8%80%85%E5%8F%AF%E8%83%BD%E5%B0%86%E8%A2%AB%E9%87%8A%E6%94%BE",
+      "source": "法广中文",
+      "summary": "被俄罗斯当局以涉嫌间谍罪拘留的《北海道新闻》记者今井裕纪的妻子今井望美，于26日公开了一篇手记，呼吁俄方尽早释放丈夫。俄罗斯国家媒体报道了这篇公开发表的手记，有媒体报道称该记者将在数月之内释放。",
+      "image": "https://s.rfi.fr/media/display/254dc87a-eb07-11f1-85a3-1991d4929b54/w:1024/p:16x9/2026-11-26T050949Z-1583462113-RC2HVOATQN38-RTRMADP-3-JAPAN-RUSSIA-JOURNALIST.jpg",
+      "published_at": "2026-11-28 16:39",
+      "timestamp": 1795855178
+    },
+    {
+      "title": "台湾地方选举投票日，台北市长选战陷入激烈拉锯",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE%E6%8A%95%E7%A5%A8%E6%97%A5%EF%BC%8C%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E6%88%98%E9%99%B7%E5%85%A5%E6%BF%80%E7%83%88%E6%8B%89%E9%94%AF",
+      "source": "法广中文",
+      "summary": "法新社周六（11月28日）报导，台湾九合一地方选举当天，台北市长选举竞争异常激烈，民众在台北的学校和寺庙外排队投票。此次选举每四年举行一次，全台23个县市共约2350万人口，将选出近1.1万个公职席位…",
+      "image": "https://s.rfi.fr/media/display/8698e3cc-eb06-11f1-b925-1991d4929b54/w:1024/p:16x9/AP26329363411304.jpg",
+      "published_at": "2026-11-28 16:35",
+      "timestamp": 1795854918
+    },
+    {
+      "title": "台湾选举投票日开锣：有票港人投票忙 无票港人忙观选",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261128-%E5%8F%B0%E6%B9%BE%E9%80%89%E4%B8%BE%E6%8A%95%E7%A5%A8%E6%97%A5%E5%BC%80%E9%94%A3-%E6%9C%89%E7%A5%A8%E6%B8%AF%E4%BA%BA%E6%8A%95%E7%A5%A8%E5%BF%99-%E6%97%A0%E7%A5%A8%E6%B8%AF%E4%BA%BA%E5%BF%99%E8%A7%82%E9%80%89",
+      "source": "法广中文",
+      "summary": "身为近二千万台湾九合一选举选民的一员，手中有票的香港移民由今(28日)早 8 时开始，纷纷到不同票站投票，有些更是不惜千里从境外赶回来支持心仪的候选人，有港裔「首投族」表明，是为能投票和沈伯洋赶回来；…",
+      "image": "https://s.rfi.fr/media/display/42abc7c4-eb06-11f1-bdb2-174dac1c1bf0/w:1024/p:16x9/28-11-%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E4%B8%BE%E7%BB%93%E6%9E%9C%E5%BD%B1%E5%93%8D%E6%B7%B1%E8%BF%9C-%E4%B8%8D%E5%B0%91%E5%B8%82%E6%B0%91%E6%97%A9%E4%B8%8A%E4%BE%BF%E5%B7%B2%E5%88%B0%E7%A5%A8%E7%AB%99%E6%8A%95%E7%A5%A8-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg",
+      "published_at": "2026-11-28 16:33",
+      "timestamp": 1795854810
+    },
+    {
+      "title": "台灣「九合一」選舉與核電公投：開票結果實時更新",
+      "link": "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "台灣「九合一」選舉與核能政策公投投票結束，全台1.8萬餘處投票所隨即即場點票。BBC中文緊貼開票進展。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de3d/live/fa7c0280-e5d2-11f1-99b6-a35a62fa4264.png",
+      "published_at": "2026-11-28 16:31",
+      "timestamp": 1795854683
+    },
+    {
+      "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
+      "link": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices a…",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg",
+      "published_at": "2026-11-28 14:39",
+      "timestamp": 1795847948
+    }
+  ]
+}
