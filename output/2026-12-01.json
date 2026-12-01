@@ -1,0 +1,1206 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 19:28:02",
+  "sources": [
+    "BBC 中文",
+    "FT 中文网",
+    "Hacker News",
+    "Odaily 星球日报",
+    "TechCrunch",
+    "The Verge",
+    "半岛电视台",
+    "法广中文",
+    "纽约时报中文",
+    "美国之音中文"
+  ],
+  "articles": [
+    {
+      "title": "恢复出块，Cosmos Hub实际重启时间较原定时间推迟约5分钟",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540870",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 Cosmos Hub 监测，Cosmos Hub 于北京时间 12 月 1 日 19:05 在高度 34,125,532 恢复出块，并持续生成新区块，较原定的北京时间 19…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540870?w=600&h=338",
+      "published_at": "2026-12-01 19:22",
+      "timestamp": 1796124140
+    },
+    {
+      "title": "Bitget美股转仓百万补贴第2期开启，单人最高可获12,000美元奖励",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540869",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 Bitget 推出美股转仓百万补贴第 2 期活动，参与时间为 2026 年 12 月 1 日 19:00 至 2027 年 1 月 7 日 23:59（UTC+8），总奖池价值…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540869?w=600&h=338",
+      "published_at": "2026-12-01 19:20",
+      "timestamp": 1796124056
+    },
+    {
+      "title": "代表币安的律师事务所或通过比特币链上交易发送资产冻结令，涉及约2.35万个地址",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540868",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 代表币安的律师事务所或通过比特币链上交易发送资产冻结令，涉及约 2.35 万个地址。",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540868?w=600&h=338",
+      "published_at": "2026-12-01 19:17",
+      "timestamp": 1796123833
+    },
+    {
+      "title": "为什么朝鲜金正恩现在访华?.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "分析家认为这次访问是朝鲜通过钦恢复与美国外交的机会. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 19:17",
+      "timestamp": 1796123828
+    },
+    {
+      "title": "俄罗斯白天的攻击在乌克兰首都基辅造成4人死亡",
+      "link": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "罢工发生在泽连斯基总统把城市置于高度戒备状态 道路和桥梁...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0eac23-1796123683.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 19:15",
+      "timestamp": 1796123745
+    },
+    {
+      "title": "英伟达(NVDA.O)盘前涨幅扩大至3.7%",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540866",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 根据 MSX.COM 数据，英伟达(NVDA.O)盘前涨幅扩大至 3.7%。",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540866?w=600&h=338",
+      "published_at": "2026-12-01 19:08",
+      "timestamp": 1796123320
+    },
+    {
+      "title": "两家银行可通过单笔以太坊交易完成跨私有账本外汇原子结算",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540865",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 EthSystems 发布报告和参考设计，演示两家银行如何通过一笔以太坊交易，在各自的机密账本之间完成外汇原子结算。示例中，一家银行以代币化美国国债为抵押借入欧元数小时，再卖出…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540865?w=600&h=338",
+      "published_at": "2026-12-01 19:08",
+      "timestamp": 1796123303
+    },
+    {
+      "title": "约克维尔证券：给予Anthropic(ANT.O)“跑赢大盘”评级，目标价为120美元",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540864",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 约克维尔证券：首次覆盖 Anthropic(ANT.O)，给予“跑赢大盘”评级，目标价为 120 美元。(金十)",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540864?w=600&h=338",
+      "published_at": "2026-12-01 19:07",
+      "timestamp": 1796123242
+    },
+    {
+      "title": "盘前上涨9%，Strategy股价达86.60美元",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540862",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 Bitcoin Treasuries 在 X 平台发文表示，Strategy（MSTR）盘前股价上涨 9%，至 86.60 美元。此前，MSCI 已于昨日收盘时将 Strate…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540862?w=600&h=338",
+      "published_at": "2026-12-01 19:01",
+      "timestamp": 1796122865
+    },
+    {
+      "title": "有用吗?",
+      "link": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+      "source": "The Verge",
+      "summary": "每个工作场所都是邪教 诸有道相. 有神话 有一些头像和...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/HR_lede.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 19:00",
+      "timestamp": 1796122802
+    },
+    {
+      "title": "Gate Europe CEO Dr. Giovanni Cunti： 从市场分立到金融互联，传统与数字资产正在加速走向融合",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540860",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 Gate Europe CEO Dr. Giovanni Cunti 最新发布的 LinkedIn 专栏，传统金融与数字资产市场正加速连接，资产代币化、数字支付及区块链基础…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540860?w=600&h=338",
+      "published_at": "2026-12-01 18:58",
+      "timestamp": 1796122685
+    },
+    {
+      "title": "巴勒斯坦周刊:以色列杀害加沙官员;定居者运行amok",
+      "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "以色列的攻击杀死了加沙高级官员,而定居者的暴力日益暴露在...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0ae6ea3227f-1795876586.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 18:55",
+      "timestamp": 1796122508
+    },
+    {
+      "title": "CBRS 24小时上涨15.0%",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540856",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据 MSX.COM 数据，CBRS 24 小时上涨 15.0%、1 小时上涨 10.8%，现报 111.41 USDT。 此前消息，英伟达宣布与 Cerebras 合作，以加速…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540856?w=600&h=338",
+      "published_at": "2026-12-01 18:35",
+      "timestamp": 1796121354
+    },
+    {
+      "title": "金正恩國事訪問中國：抵達北京人民大會堂畫面曝光，官媒稱與習近平舉行會談",
+      "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "金正恩與妻子李雪主抵達北京人民大會堂的畫面曝光，當地正為他們舉行歡迎儀式。目前我們都知道什麼？",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ab5/live/1d624bd0-ed6f-11f1-99b6-a35a62fa4264.jpg",
+      "published_at": "2026-12-01 18:26",
+      "timestamp": 1796120777
+    },
+    {
+      "title": "乌兹别克斯坦的辛达罗夫带领古克什出战世界国际象棋锦标赛4-2",
+      "link": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "印度 ^ 039;出任国际象棋冠军的古克什·多姆马拉朱(Gukesh Dommaraju),跟随贾沃克希尔·辛达罗夫出战冠军. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261130__D93F2ZQ__v1__HighRes__SwitzerlandChessWorld-1796118528.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 18:22",
+      "timestamp": 1796120569
+    },
+    {
+      "title": "某巨鲸通过TWAP在Trade.xyz开立约501万美元Anthropic空仓，浮亏3891美元",
+      "link": "https://www.odaily.news/zh-CN/newsflash/540853",
+      "source": "Odaily 星球日报",
+      "summary": "Odaily星球日报讯 据某巨鲸监测，Anthropic 美股上一交易日收涨 15.86%，报 106.45 美元。今日美股盘前，某巨鲸通过一笔分时委托（TWAP）在 Trade.xyz 新开约 50…",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.odaily.news%2Fzh-CN%2Fnewsflash%2F540853?w=600&h=338",
+      "published_at": "2026-12-01 18:21",
+      "timestamp": 1796120505
+    },
+    {
+      "title": "随着预防资金的减少,一些国家的艾滋病毒感染率上升",
+      "link": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "12月1日是世界艾滋病日,全世界仍有近4 100万人感染艾滋病毒。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Interactive_WorldAids_Day_Dec1_2026-08-1796115488.png?resize=1200%2C630",
+      "published_at": "2026-12-01 18:17",
+      "timestamp": 1796120233
+    },
+    {
+      "title": "泽连斯基：美乌谈类似北约第五条安保机制，相关认识已“更明确”",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261201-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA-%E7%BE%8E%E4%B9%8C%E8%B0%88%E7%B1%BB%E4%BC%BC%E5%8C%97%E7%BA%A6%E7%AC%AC%E4%BA%94%E6%9D%A1%E5%AE%89%E4%BF%9D%E6%9C%BA%E5%88%B6%EF%BC%8C%E7%9B%B8%E5%85%B3%E8%AE%A4%E8%AF%86%E5%B7%B2-%E6%9B%B4%E5%8A%A0%E6%B8%85%E6%99%B0",
+      "source": "法广中文",
+      "summary": "综合路透社等12月1日消息，乌克兰总统弗拉基米尔·泽连斯基前一日表示，乌克兰已与美国及欧洲就外交途径结束战争的安全保障等展开了进一步的磋商。美国驻欧洲盟军最高司令、美国将军亚历克苏斯·格林克维奇当天访…",
+      "image": "https://s.rfi.fr/media/display/61bb8396-ed6f-11f1-b3cb-f3f429403790/w:1024/p:16x9/2026-11-30T205012Z-1659190205-RC2KYOAG62KH-RTRMADP-3-UKRAINE-CRISIS-TALKS-EU.jpg",
+      "published_at": "2026-12-01 18:10",
+      "timestamp": 1796119814
+    },
+    {
+      "title": "爱沙尼亚为何关闭同俄罗斯的所有过境点?",
+      "link": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "决定是: &#039;a 保护措施和不对称反应;&#039;s.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0e8e656a52-1796116069.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 18:03",
+      "timestamp": 1796119384
+    },
+    {
+      "title": "爱克雅的新蓝牙演说家 长得像雕塑被闪亮的铬包裹",
+      "link": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "source": "The Verge",
+      "summary": "艾克亚的新库尔图雷尔 加入了越来越多的蓝牙演说家的集合 来自平地的毛发...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.740836125969%2C100%2C78.518327748063&amp;w=1200",
+      "published_at": "2026-12-01 18:00",
+      "timestamp": 1796119200
+    },
+    {
+      "title": "巴勒斯坦团结在土耳其足球中展示",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "加拉塔萨赖球员在对阵伊斯坦布尔的贝西克塔斯的比赛中先穿了亲巴勒斯坦的球衣.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796118858.jpg?resize=1620%2C1080&amp;quality=80",
+      "published_at": "2026-12-01 17:54",
+      "timestamp": 1796118864
+    },
+    {
+      "title": "美国警告在华经营风险上升后，北京指责“抹黑中国营商环境”",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261201-%E7%BE%8E%E5%9B%BD%E8%AD%A6%E5%91%8A%E5%9C%A8%E5%8D%8E%E7%BB%8F%E8%90%A5%E9%A3%8E%E9%99%A9%E4%B8%8A%E5%8D%87%E5%90%8E%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%8C%87%E8%B4%A3-%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9B%BD%E8%90%A5%E5%95%86%E7%8E%AF%E5%A2%83",
+      "source": "法广中文",
+      "summary": "路透社报道称，美国政府周一向本国企业发布警示，提醒在中国开展业务正面临越来越高的风险。中国外交部周二（12月1日）对此表示坚决反对，并指责美国对中国合法、正当的措施进行“无理指责”，抹黑中国营商环境。",
+      "image": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "published_at": "2026-12-01 17:46",
+      "timestamp": 1796118379
+    },
+    {
+      "title": "法国总统选举：不屈法国党与绿党达成协议、准备支持梅朗雄",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261201-%E6%B3%95%E5%9B%BD%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE-%E4%B8%8D%E5%B1%88%E6%B3%95%E5%9B%BD%E5%85%9A%E4%B8%8E%E7%BB%BF%E5%85%9A%E8%BE%BE%E6%88%90%E5%8D%8F%E8%AE%AE-%E5%87%86%E5%A4%87%E6%94%AF%E6%8C%81%E6%A2%85%E6%9C%97%E9%9B%84",
+      "source": "法广中文",
+      "summary": "为明年的总统大选做准备，法国左翼阵营展开新一轮政治整合，极左的不屈法国党与生态绿党达成合作协议，绿党准备全力支持不屈法国党领导人梅朗雄参选总统。",
+      "image": "https://s.rfi.fr/media/display/338c2460-ed1c-11f1-a2e3-f3f429403790/w:1024/p:16x9/AFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg",
+      "published_at": "2026-12-01 17:44",
+      "timestamp": 1796118273
+    },
+    {
+      "title": "以色列定居者在袭击巴勒斯坦村庄时以教堂为目标",
+      "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "美国驻以色列大使谴责对占领地拉马拉附近Taybeh和Aboud教堂的袭击.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 17:43",
+      "timestamp": 1796118190
+    },
+    {
+      "title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
+      "link": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "黃仁勳將面對民主、共和兩黨議員的嚴厲質詢。這場風波也使美國總統特朗普面臨政治上的棘手局面。他此前曾親自介入，推動黃仁勳重返輝達領導層。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+      "published_at": "2026-12-01 17:41",
+      "timestamp": 1796118098
+    },
+    {
+      "title": "Nvidia的黄詹森出席美国国会: 还有什么期待",
+      "link": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "有影响力的科技首席执行官 可能会在潜在的中国人 进入他的事务所时受到质疑...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0e8880-1796114560.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 17:31",
+      "timestamp": 1796117496
+    },
+    {
+      "title": "国民党地方选举遇挫后，国台办主任宋涛在京会见国民党代表团",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE%E9%81%87%E6%8C%AB%E5%90%8E%EF%BC%8C%E5%9B%BD%E5%8F%B0%E5%8A%9E%E4%B8%BB%E4%BB%BB%E5%AE%8B%E6%B6%9B%E5%9C%A8%E4%BA%AC%E4%BC%9A%E8%A7%81%E5%9B%BD%E6%B0%91%E5%85%9A%E4%BB%A3%E8%A1%A8%E5%9B%A2",
+      "source": "法广中文",
+      "summary": "台湾地方选举于上周末结束后，国民党遭遇惨败，周一(11月30日)，国台办主任宋涛会见了到访北京的国民党代表团。",
+      "image": "https://s.rfi.fr/media/display/2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3/w:1024/p:16x9/2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg",
+      "published_at": "2026-12-01 17:27",
+      "timestamp": 1796117269
+    },
+    {
+      "title": "联合国调查说,以色列在黎巴嫩犯下了战争罪",
+      "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "报告详述了包括故意杀人,被强迫失踪和夷平.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101809Z_1067764911_RC2QFKAJZRR8_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796117220.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 17:17",
+      "timestamp": 1796116650
+    },
+    {
+      "title": "马来西亚要求美国提供进口英伟达先进芯片企业名单，但不限制中企在地投资半导体产业",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E8%A6%81%E6%B1%82%E7%BE%8E%E5%9B%BD%E6%8F%90%E4%BE%9B%E8%BF%9B%E5%8F%A3%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95%EF%BC%8C%E4%BD%86%E4%B8%8D%E9%99%90%E5%88%B6%E4%B8%AD%E4%BC%81%E5%9C%A8%E5%9C%B0%E6%8A%95%E8%B5%84%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A",
+      "source": "法广中文",
+      "summary": "马来西亚贸易部长周二（12月1日）表示，为防止先进芯片被转运至其他国家，马来西亚已要求美国提供进口英伟达先进芯片的企业名单。",
+      "image": "https://s.rfi.fr/media/display/779d745a-ed04-11f1-80f5-1991d4929b54/w:1024/p:16x9/2026-11-30T120009Z-1551650317-RC2Z28AXCDCA-RTRMADP-3-NVIDIA-CEO-COMPLIANCE.jpg",
+      "published_at": "2026-12-01 17:14",
+      "timestamp": 1796116494
+    },
+    {
+      "title": "中国对49国免签政策延长至2028年底，前八月外国公民入境人次同比增20%",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E4%B8%AD%E5%9B%BD%E5%B0%86%E5%85%8D%E7%AD%BE%E5%85%A5%E5%A2%83%E6%94%BF%E7%AD%96%E5%BB%B6%E9%95%BF%E8%87%B32028%E5%B9%B4%E5%BA%95%EF%BC%8C%E5%89%8D%E5%85%AB%E6%9C%88%E5%A4%96%E5%9B%BD%E5%85%AC%E6%B0%91%E5%85%A5%E5%A2%83%E4%BA%BA%E6%AC%A1%E5%90%8C%E6%AF%94%E5%A2%9E20",
+      "source": "法广中文",
+      "summary": "中国外交部周二（12月1日）宣布，将对包括法国、加拿大、日本在内的49个国家实行的免签入境政策延长至2028年12月31日。根据该政策，符合条件国家的普通护照持有人可因商务、旅游、探亲或过境等目的入境…",
+      "image": "https://s.rfi.fr/media/display/4e45828a-dc26-11f1-bca5-a575454bc579/w:1024/p:16x9/2026-11-02T014858Z-591326156-RC2DFOAP6SP9-RTRMADP-3-CHINA-AVIATION-RESULTS.jpg",
+      "published_at": "2026-12-01 17:03",
+      "timestamp": 1796115833
+    },
+    {
+      "title": "印度板球教练Gambhir因排斥Mohammed Siraj而面临批评",
+      "link": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "&#039; 他们的意见是&#039; 不持有任何值&#039; &#039; 他们也没有什么可以提供...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8XE73K__v1__HighRes__CricketNzlInd-1796114295.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 17:01",
+      "timestamp": 1796115668
+    },
+    {
+      "title": "西班牙向正确的转变对亲巴勒斯坦运动意味着什么?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "西班牙的变革可能是一个挑战。 但它也可能预示...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-15T194158Z_1521410398_RC2ICHABZLIB_RTRMADP_3_ISRAEL-PALESTINIANS-SPAIN-STRIKE-1796115272.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 16:58",
+      "timestamp": 1796115518
+    },
+    {
+      "title": "海茨纳推论 API",
+      "link": "https://www.hetzner.com/ai/inference-api/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.hetzner.com/ai/inference-api/ 评论 URL:https://news.ycombinator.com/it.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.hetzner.com%2Fai%2Finference-api%2F?w=600&h=338",
+      "published_at": "2026-12-01 16:51",
+      "timestamp": 1796115107
+    },
+    {
+      "title": "中国留学生涉嫌将19岁日本女大学生推下铁轨使其死亡",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261201-%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%B6%89%E5%AB%8C%E5%B0%8619%E5%B2%81%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%8E%A8%E4%B8%8B%E9%93%81%E8%BD%A8%E4%BD%BF%E5%85%B6%E6%AD%BB%E4%BA%A1",
+      "source": "法广中文",
+      "summary": "11月30日，在日本东京JR马喰町电车站，一名女性被一名男子从身后推下站台，坠入铁轨，被驶来的列车撞击身亡。警视厅久松警署当场以涉嫌杀人未遂逮捕了这名男子，这名男子是日本语学校中国籍留学生，20岁的张…",
+      "image": "https://s.rfi.fr/media/display/55133bc2-ed63-11f1-9f39-f9cf020caef6/w:1024/p:16x9/AP21281058068122.jpg",
+      "published_at": "2026-12-01 16:47",
+      "timestamp": 1796114854
+    },
+    {
+      "title": "鲍勃公司",
+      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://lucumr.poco.org/2026/11/28/bob/ 评论 URL:https://news.ycombinator.com/ite.",
+      "image": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png",
+      "published_at": "2026-12-01 16:46",
+      "timestamp": 1796114794
+    },
+    {
+      "title": "金正恩抵京开启首次对华国事访问，分析指意在向美展示“中国站在他身后”",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E4%BA%AC%EF%BC%8C%E5%88%86%E6%9E%90%E6%8C%87%E5%B8%8C%E6%9C%9B%E7%A1%AE%E8%AE%A4%E8%8B%A5%E7%BE%8E%E6%9C%9D%E9%87%8D%E5%90%AF%E5%AF%B9%E8%AF%9D%E8%83%BD%E5%90%A6%E8%8E%B7%E5%8F%96%E5%8C%97%E4%BA%AC%E6%94%AF%E6%8C%81",
+      "source": "法广中文",
+      "summary": "中国官方媒体报道，朝鲜领导人金正恩周二（12月1日）抵达北京，是四十多年来朝鲜领导人首次对中国进行国事访问。朝中社报道称，金正恩乘坐其标志性的低速装甲专列前往中国，照片显示，金正恩的夫人李雪主也与金正…",
+      "image": "https://s.rfi.fr/media/display/65392a38-ed5f-11f1-8ec5-2196f73d5710/w:1024/p:16x9/AP26335256623169.jpg",
+      "published_at": "2026-12-01 16:34",
+      "timestamp": 1796114064
+    },
+    {
+      "title": "印度领导索克特的27M回合,",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch",
+      "summary": "Soket AI已经在会谈中筹集了2亿多美元,因为它旨在开发出一万亿个参数. .",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
+      "published_at": "2026-12-01 16:30",
+      "timestamp": 1796113800
+    },
+    {
+      "title": "C++ 组合 需要抓取, 并快速",
+      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.vinniefalco.com/p/c-需要-catch-up-和-fast 评论 URL:https://news.y.",
+      "image": "https://substackcdn.com/image/fetch/$s_!LwKe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F508dd6ee-e24b-4c88-942f-ec10f9c7deec_1280x720.jpeg",
+      "published_at": "2026-12-01 16:18",
+      "timestamp": 1796113080
+    },
+    {
+      "title": "法庭审理充公黎智英逾亿港元财产案　辩方质疑充公令涉越权及双重惩罚",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261201-%E6%B3%95%E5%BA%AD%E5%AE%A1%E7%90%86%E5%85%85%E5%85%AC%E9%BB%8E%E6%99%BA%E8%8B%B1%E9%80%BE%E4%BA%BF%E6%B8%AF%E5%85%83%E8%B4%A2%E4%BA%A7%E6%A1%88-%E8%BE%A9%E6%96%B9%E8%B4%A8%E7%96%91%E5%85%85%E5%85%AC%E4%BB%A4%E6%B6%89%E8%B6%8A%E6%9D%83%E5%8F%8A%E5%8F%8C%E9%87%8D%E6%83%A9%E7%BD%9A",
+      "source": "法广中文",
+      "summary": "遭重判监禁20年的《苹果日报》创办人黎智英，再被港府引用《港区国安法》申请充公他名下及相关公司的逾亿元财产，案件周一(30日)开审，港府是否有权充公相关财产，是案件的争议焦点。律政司一方以有理由相信黎…",
+      "image": "https://s.rfi.fr/media/display/c4312e14-0566-11f1-a316-005056a97e36/w:1024/p:16x9/2026-02-08T235858Z-586547104-RC20IJAJMA55-RTRMADP-3-HONGKONG-SECURITY.jpg",
+      "published_at": "2026-12-01 16:16",
+      "timestamp": 1796112983
+    },
+    {
+      "title": "AI 推出起步器 Aries Global Lands $500,000由通用催化剂提供的非稀释性资金",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch",
+      "summary": "收购已成立的软件公司并用AI对其进行整顿的Aries,计划使用新鲜的. .",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
+      "published_at": "2026-12-01 16:00",
+      "timestamp": 1796112000
+    },
+    {
+      "title": "美国在加勒比地区对可疑 \" 毒贩 \" 进行袭击时杀害了6人",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "美国军方说,在对卡的可疑贩毒船的打击中,有6人丧生. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796111435.jpg?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-12-01 15:53",
+      "timestamp": 1796111599
+    },
+    {
+      "title": "以色列的Eisenkot与特朗普在推动组建政府时交谈",
+      "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "前军事长官在与美国总统的谈话中,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-1796108313.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 15:49",
+      "timestamp": 1796111393
+    },
+    {
+      "title": "联合国报告显示,全球人类发展进展脱轨",
+      "link": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "联合国称发展进展脆弱而不平衡,",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0e66e8-1796105960.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 15:38",
+      "timestamp": 1796110693
+    },
+    {
+      "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+      "link": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "短短幾年內，Nvidia這家晶片製造商已發展成為全球最重要的科技公司之一。 BBC 對其驚人的崛起歷程進行了深入剖析。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
+      "published_at": "2026-12-01 15:11",
+      "timestamp": 1796109086
+    },
+    {
+      "title": "里普尔,科瓦茨",
+      "link": "https://aphyr.com/posts/432-rip-kovacs",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://aphyr.com/posts/432-rip-kovacs 评论 URL:https://news.ycombinator.com/items?.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Faphyr.com%2Fposts%2F432-rip-kovacs?w=600&h=338",
+      "published_at": "2026-12-01 15:10",
+      "timestamp": 1796109021
+    },
+    {
+      "title": "「我還是個孩子，他們強迫我和男人睡覺」：印尼島女孩被迫生育並淪為「奴隸」",
+      "link": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "印尼松巴島上的許多居民由於古老的信仰體係而遭受可怕的虐待，這種信仰體系意味著有些人被當作富人的財產。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e10/live/d12b7410-c854-11f1-8965-5da449ed1a42.jpg",
+      "published_at": "2026-12-01 14:55",
+      "timestamp": 1796108112
+    },
+    {
+      "title": "8 Sleep 在更新后提供免费替换, 使其一些旧设备失效",
+      "link": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "source": "TechCrunch",
+      "summary": "多个\"八个睡眠\"用户本月报道称其设备被砖砌.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Eight-Sleep-Pod-5-Hero-1.png?resize=1200,674",
+      "published_at": "2026-12-01 14:54",
+      "timestamp": 1796108080
+    },
+    {
+      "title": "伊朗-美国交易还是可能的",
+      "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "但它需要协调一致的国际努力和说服,以实现。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-08-27T182855Z_1439821261_RC267NA1BZVW_RTRMADP_3_IRAN-CRISIS-QATAR-1796107365.jpg?resize=1200%2C630",
+      "published_at": "2026-12-01 14:44",
+      "timestamp": 1796107471
+    },
+    {
+      "title": "对加沙巴勒斯坦人来说,",
+      "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "随着价格的飙升和供应的减少,加沙妇女为购买化妆品而挣扎。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/873A6046-copy-1796076105.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 14:30",
+      "timestamp": 1796106653
+    },
+    {
+      "title": "美军说有六人在加勒比海的毒品船上被击毙",
+      "link": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "袭击使去年9月以来在此类船只袭击中丧生的人数至少达到.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T020435Z_2067228139_RC2QYOADG232_RTRMADP_3_USA-TRUMP-STRIKE-CARIBBEAN-1796103566.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 14:29",
+      "timestamp": 1796106580
+    },
+    {
+      "title": "新西兰-印度系列 雨水冲出第二次试验",
+      "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "印度需要303跑道 新西兰正在猎取9个wickets 以赢得第二次测试和赛利...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261201__D949969__v1__HighRes__CricketNzlInd-1796103124_818e48-1796103602.jpg?resize=1200%2C630&amp;quality=80",
+      "published_at": "2026-12-01 14:22",
+      "timestamp": 1796106160
+    },
+    {
+      "title": "印度边境州的部落抗议Modi的水坝计划,",
+      "link": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "阿鲁纳恰尔邦的阿迪斯人表示290米高电能项目将淹没他们的村庄并.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/09/AFP__20250930__73J34XM__v2__HighRes__TopshotIndiaChinaWaterEnvironment-1759220669.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 14:15",
+      "timestamp": 1796105731
+    },
+    {
+      "title": "一些最好的索尼,LG,TCL电视机 仍然超过50%的网路周一。",
+      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "summary": "我们大多数人花了很多时间和我们的电视, 无论是看电影,电视节目, 以及新闻或播放...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 14:08",
+      "timestamp": 1796105317
+    },
+    {
+      "title": "非洲Loftyinc Capital关闭了6000万美元的基金以支持早期的起步企业",
+      "link": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "source": "TechCrunch",
+      "summary": "Loftyinc Capital星期二宣布一个名为“阿尔法”的6 000万美元的基金结束。",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Loftyinc-Capital.jpg?resize=1200,857",
+      "published_at": "2026-12-01 14:00",
+      "timestamp": 1796104800
+    },
+    {
+      "title": "最好的最后一分钟交易 抓住网络周一",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "summary": "编辑们的笔记:我们2026星期一的网络报导, 我们不会再更新这个p...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 14:00",
+      "timestamp": 1796104800
+    },
+    {
+      "title": "朝鲜金正恩首次访华",
+      "link": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "金和习期望在会谈中讨论双边关系,区域问题和战略信任等. .",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440",
+      "published_at": "2026-12-01 13:15",
+      "timestamp": 1796102115
+    },
+    {
+      "title": "因与2013年化学袭击有关而被捕的前叙利亚将领",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "法国通缉的前叙利亚大将巴萨姆·哈桑被拘捕.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796100631.jpg?resize=1920%2C1080&amp;quality=80",
+      "published_at": "2026-12-01 12:51",
+      "timestamp": 1796100709
+    },
+    {
+      "title": "溥仪与庄士敦：紫禁城里的奇特“盟友”",
+      "link": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "在《中国末代皇帝》中，通过溥仪的老师庄士敦的信件和回忆录以及婉容的英语老师英格拉姆的日记，作家保罗·弗伦奇从一个新的角度重现了中国帝制历史的最后一章。 Alamy 中国末代皇帝溥仪与他的妻子婉容，摄于…",
+      "image": "https://static01.nyt.com/images/2026/11/18/books/00TBRFrench-Review/00TBRFrench-Review-videoLarge.jpg",
+      "published_at": "2026-12-01 12:48",
+      "timestamp": 1796100534
+    },
+    {
+      "title": "法院驳回萨科齐在利比亚融资案中的上诉",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "法国上诉法院维持前总统尼古拉·萨科齐的五年监禁判决。",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796100318.jpg?resize=1620%2C1080&amp;quality=80",
+      "published_at": "2026-12-01 12:47",
+      "timestamp": 1796100442
+    },
+    {
+      "title": "我们离第三次世界大战比想象中更近吗？",
+      "link": "https://cn.nytimes.com/world/20261201/world-war-3-iran-ukraine-nuclear-trump/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "东欧和中东的战争交织在一起，人们对核武扩散的担忧有增无减。尽管暴力程度尚未达到以往世界大战的水平，但一些分析人士表示，当前局势已构成一个处于战争中的世界。 Finbarr O’Reilly for T…",
+      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-articleLarge.jpg",
+      "published_at": "2026-12-01 12:16",
+      "timestamp": 1796098603
+    },
+    {
+      "title": "Anthropic 揭幕方法理论上解开后量子加密",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "AI公司称其发现对加密信息的安全没有实际威胁.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1796085133_4d9aa1-1796094181.jpg?resize=1200%2C630&amp;quality=80",
+      "published_at": "2026-12-01 12:02",
+      "timestamp": 1796097773
+    },
+    {
+      "title": "加拿大表示,",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+      "source": "半岛电视台",
+      "summary": "外交部长说,加拿大 ####039; 贸易门户被暂时中止 在一个安全brea...",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2017-03-22T000000Z_1837121983_RC1977AD0020_RTRMADP_3_CANADA-BUDGET-1796097751_b434d2-1796100022.jpg?resize=1200%2C630&amp;quality=80",
+      "published_at": "2026-12-01 12:01",
+      "timestamp": 1796097661
+    },
+    {
+      "title": "中国品牌如何撼动阿根廷汽车市场",
+      "link": "https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "自阿根廷去年对电动和混合动力汽车减免关税以来，中国品牌的汽车销量大幅攀升。与在世界其他地区一样，中国汽车的稳步扩张侵蚀了老牌汽车制造商的销量和利润。 Sarah Pabst for The New Y…",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-argentina-ev-01-ktwg/30biz-argentina-ev-01-ktwg-articleLarge.jpg",
+      "published_at": "2026-12-01 11:59",
+      "timestamp": 1796097581
+    },
+    {
+      "title": "西班牙右翼上台對歐洲意味著什麼？",
+      "link": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+      "published_at": "2026-12-01 11:36",
+      "timestamp": 1796096176
+    },
+    {
+      "title": "博斯最新的静悄悄的耳机仍为网络周一的近一半。",
+      "link": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "网络周一快结束了, 那个B...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268702_Bose_QuietComfort_Headphones_Gen_2_review_JHIGGINS_716A9403.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 11:12",
+      "timestamp": 1796094776
+    },
+    {
+      "title": "Cloudflare Clairic System 1 提取模型现在开放-重量",
+      "link": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://blog.cloudflare.com/open-clairic/评论 URL:https://news.ycombinator.com/it.",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+      "published_at": "2026-12-01 11:08",
+      "timestamp": 1796094538
+    },
+    {
+      "title": "极右翼领导人将如何改变欧洲",
+      "link": "https://cn.nytimes.com/world/20261201/spain-election-europe-right/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "极右翼政党刚刚在西班牙大选中取得突破。2027年，包括法国在内的十余个欧洲国家将举行选举，极右翼领导人可能在欧洲核心国家掌权，这可能重塑欧洲政治版图。 David Ramos/Getty Images…",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-theworld-eu-far-right-01-lmkw/01int-theworld-eu-far-right-01-lmkw-videoLarge.jpg",
+      "published_at": "2026-12-01 10:56",
+      "timestamp": 1796093803
+    },
+    {
+      "title": "这些是二号交换机的交易,",
+      "link": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+      "source": "The Verge",
+      "summary": "网络周一已经到了最后时刻了 但你仍然有时间节省一些 伟大的游戏G...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0175_f1b8d7.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 10:46",
+      "timestamp": 1796093213
+    },
+    {
+      "title": "发现全国禁飞航班的联邦航空局系统失灵的原因",
+      "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.local3news.com/regional-national/cause-of-faa-system-faurure-that-beaked.",
+      "image": "https://bloximages.newyork1.vip.townnews.com/local3news.com/content/tncms/assets/v3/editorial/1/94/194bc6e5-67cd-57e0-9cf9-ee66f381e067/6b0e2ec1e4278.preview.jpg?crop=1068%2C561%2C0%2C79",
+      "published_at": "2026-12-01 10:45",
+      "timestamp": 1796093129
+    },
+    {
+      "title": "特朗普家族与英伟达的关系引发质疑和批评",
+      "link": "https://cn.nytimes.com/usa/20261201/trump-family-nvidia-investments-ai-crypto/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "特朗普本人直接持有价值数百万美元的英伟达股票，而特朗普家族投资了与英伟达有合作关系的数据中心和人工智能公司。这再次引发了外界对利益冲突的担忧和质疑。 Doug Mills/The New York T…",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-articleLarge-v2.jpg",
+      "published_at": "2026-12-01 10:44",
+      "timestamp": 1796093068
+    },
+    {
+      "title": "金正恩为何此时访问中国？习近平能从中获得什么？",
+      "link": "https://cn.nytimes.com/world/20261201/north-korea-kim-jong-un-china-summit/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "北京称金正恩将对中国进行国事访问，届时将举行欢迎仪式和宴会。分析人士关注此次会晤是否能让金正恩和特朗普重启外交，而促成两人会谈将使习近平受益。 Korean Central News Agency, …",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-nkorea-china-pbcz/30int-nkorea-china-pbcz-articleLarge-v2.jpg",
+      "published_at": "2026-12-01 09:55",
+      "timestamp": 1796090119
+    },
+    {
+      "title": "量子后密码仍然安全",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://blog.cloudflare.com/pq-is-still-safe/ 评论 URL:https://news.ycombinator.co.",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png",
+      "published_at": "2026-12-01 09:34",
+      "timestamp": 1796088871
+    },
+    {
+      "title": "我们最喜欢的很多节日礼物 都被网路周一打折扣了",
+      "link": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+      "source": "The Verge",
+      "summary": "网路周一可以做一些节日购物,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6928.jpeg?quality=90&amp;strip=all&amp;crop=0%2C10.728990089582%2C100%2C78.542019820836&amp;w=1200",
+      "published_at": "2026-12-01 09:00",
+      "timestamp": 1796086800
+    },
+    {
+      "title": "红头与能抗麻醉的突变相接 (2024)",
+      "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://health.clevelandclinic.org/Why-do-redheads-需要-更麻醉 评论 URL: h.",
+      "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771",
+      "published_at": "2026-12-01 08:50",
+      "timestamp": 1796086251
+    },
+    {
+      "title": "吴恺被绑架杀害：是暴力伤害致死事件，还是谋杀？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261201-%E5%90%B4%E6%81%BA%E8%A2%AB%E7%BB%91%E6%9E%B6%E6%9D%80%E5%AE%B3-%E6%98%AF%E6%9A%B4%E5%8A%9B%E4%BC%A4%E5%AE%B3%E8%87%B4%E6%AD%BB%E4%BA%8B%E4%BB%B6%EF%BC%8C%E8%BF%98%E6%98%AF%E8%B0%8B%E6%9D%80",
+      "source": "法广中文",
+      "summary": "整整两年，吴恺的朋友们一直在寻找他的下落。直到今年10月26日，一篇关于绑架者和杀人者被判刑的新闻报道发表后，吴恺的朋友们才终于知道了他的遭遇。但吴恺的朋友们不满法院的判决，他们认为这是谋杀，而法院却…",
+      "image": "https://s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg",
+      "published_at": "2026-12-01 08:49",
+      "timestamp": 1796086178
+    },
+    {
+      "title": "巴基斯坦宇航员：中巴友谊如今“比太空还要广阔”",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261201-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%AE%87%E8%88%AA%E5%91%98-%E4%B8%AD%E5%B7%B4%E5%8F%8B%E8%B0%8A%E5%A6%82%E4%BB%8A-%E6%AF%94%E5%A4%AA%E7%A9%BA%E8%BF%98%E8%A6%81%E5%B9%BF%E9%98%94",
+      "source": "法广中文",
+      "summary": "巴基斯坦宇航员穆罕默德·齐尚·阿里结束历史性太空之旅，与两名中国宇航员一起返回地球。从返回舱中出来的巴基斯坦宇航员面对镜头，满脸笑容，并 双手竖起大拇指。他对记者表示：两国之间的友谊如今已经“比太空还…",
+      "image": "https://s.rfi.fr/media/display/503f6d0c-e816-11f1-874a-95e072ff0a91/w:1024/p:16x9/AP26328147062244.jpg",
+      "published_at": "2026-12-01 08:45",
+      "timestamp": 1796085956
+    },
+    {
+      "title": "SE 3是苹果卫视 大部分人应该买 在周一的网络",
+      "link": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "由于持续进行\"黑色星期五\"/\"网络星期一\"的促销,苹果卫视SE 3在\"4\"发售. .",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257945_Applewatch_Series_11_AKrales_0052.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "published_at": "2026-12-01 08:44",
+      "timestamp": 1796085870
+    },
+    {
+      "title": "键盘和电话号码为何顺序不同? (2020)",
+      "link": "https://retrocomputing.stackexchange.com/questions/15611",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://retrocomputing.stack exchange.com/ questions/15611 评论 URL:https://news.yco.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fretrocomputing.stackexchange.com%2Fquestions%2F15611?w=600&h=338",
+      "published_at": "2026-12-01 08:27",
+      "timestamp": 1796084871
+    },
+    {
+      "title": "72个最佳最后一分钟的网络周一交易 仍以100美元或以下的价格提供",
+      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "summary": "在假日出行,礼物,以及几乎所有东西的不断上涨的成本之间,费用可以迅速相加. .",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/hoto.jpg?quality=90&amp;strip=all&amp;crop=0,10.732984293194,100,78.534031413613",
+      "published_at": "2026-12-01 08:24",
+      "timestamp": 1796084670
+    },
+    {
+      "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+      "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/?utm_source=RSS",
+      "source": "纽约时报中文",
+      "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The Ne…",
+      "image": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-articleLarge.jpg",
+      "published_at": "2026-12-01 08:17",
+      "timestamp": 1796084230
+    },
+    {
+      "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
+      "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+      "published_at": "2026-12-01 08:07",
+      "timestamp": 1796083675
+    },
+    {
+      "title": "避孕藥為何不再是女性的首選",
+      "link": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca2e/live/d1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg",
+      "published_at": "2026-12-01 08:07",
+      "timestamp": 1796083668
+    },
+    {
+      "title": "发明谜题- 包含 25 个逻辑谜题的冒险日历",
+      "link": "https://adventofpuzzles.io/",
+      "source": "Hacker News",
+      "summary": "文章 URL: https://adventofpuzzles.io/ 页面存档备份,存于互联网档案馆. 评论 URL: https://news.ycombinator.com/roble?id=50708657.......",
+      "image": "https://adventofpuzzles.io/images/og-preview.jpg",
+      "published_at": "2026-12-01 08:01",
+      "timestamp": 1796083271
+    },
+    {
+      "title": "8BitDo的\"最终2\"是一个Verge-forrite控制器,很少低于50美元.",
+      "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "summary": "寻找一个紧凑的,有能力的游戏控制器,价格优异? 8BitDo终极2 Bluto...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/8bitdo_ultimate_2_1.jpg?quality=90&amp;strip=all&amp;crop=0,10.698809344798,100,78.602381310404",
+      "published_at": "2026-12-01 08:00",
+      "timestamp": 1796083200
+    },
+    {
+      "title": "随着一些系统重新上线,全州技术故障进入第二周",
+      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "source": "TechCrunch",
+      "summary": "因为保险人还没有公开解释什么叫...",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+      "published_at": "2026-12-01 07:27",
+      "timestamp": 1796081245
+    },
+    {
+      "title": "用于集成和模块纬度的银河准聚合量子算法[pdf]",
+      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "summary": "文章 URL: https://github.com/humanics/正规-math/blob/main/lattices/papers/01-quasi-polynomial.",
+      "image": "https://opengraph.githubassets.com/9078b2bc6dbbaff1ec7d2fb4d9309167bcd286daf5224473953525940b6185c7/anthropics/formal-math",
+      "published_at": "2026-12-01 07:00",
+      "timestamp": 1796079642
+    },
+    {
+      "title": "美国之音中文广播 (2026年11月30日) 在刚刚举行的西班牙大选中，保守派和民族主义政党取得重大胜利，执政近十年的进步派首相桑切斯将下台；特朗普建议以色列在组成新政府前不要打击伊朗",
+      "link": "https://www.voachinese.com/a/8224504.html",
+      "source": "美国之音中文",
+      "summary": "今天的重点新闻内容包括：1)美国总统特朗普建议以色列在组成新政府之前不要打击伊朗。与此同时，伊朗威胁说，如受到袭击，将把冲突扩大 2)美国司法部说，纽约一家法庭对中国科技公司华为的定罪是“一场非常重要…",
+      "image": "https://gdb.voanews.com/1b1ace6a-d720-4808-e595-08df3f2283ee_w800_h450.jpg",
+      "published_at": "2026-12-01 07:00",
+      "timestamp": 1796079604
+    },
+    {
+      "title": "将4K UHD 磁盘重新装入 Shelves 中",
+      "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.medisplaynews.com/the-odyssey-was-not-a-one-off-best-buy-puting-4k-uhd-dis. . [2018-12-29] (中文(中国大陆) ).",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.mediaplaynews.com%2Fthe-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves%2F?w=600&h=338",
+      "published_at": "2026-12-01 06:58",
+      "timestamp": 1796079506
+    },
+    {
+      "title": "Anthropic关于拉蒂斯密码学的调查结果的初步评估",
+      "link": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://cirg.org/statements/1/ 评论 URL:https://news.ycombinator.com/items?id=50707...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcirg.org%2Fstatements%2F1%2F?w=600&h=338",
+      "published_at": "2026-12-01 06:55",
+      "timestamp": 1796079332
+    },
+    {
+      "title": "巴黎上诉法院判处萨科齐五年监禁 前总统上诉最高法",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E5%B7%B4%E9%BB%8E%E4%B8%8A%E8%AF%89%E6%B3%95%E9%99%A2%E5%88%A4%E5%A4%84%E8%90%A8%E7%A7%91%E9%BD%90%E4%BA%94%E5%B9%B4%E7%9B%91%E7%A6%81-%E5%89%8D%E6%80%BB%E7%BB%9F%E4%B8%8A%E8%AF%89%E6%9C%80%E9%AB%98%E6%B3%95",
+      "source": "法广中文",
+      "summary": "被控涉嫌利比亚献金案，巴黎上诉法院周一判处法国前总统萨科齐五年监禁，法院认定其犯下“共谋罪”，“削弱了法国政体”，但萨科齐当即上诉最高法院。",
+      "image": "https://s.rfi.fr/media/display/ac5d398a-ed10-11f1-acb2-2196f73d5710/w:1024/p:16x9/2026-11-30T145330Z-401936770-RC2DYOAISKJ1-RTRMADP-3-FRANCE-POLITICS-SARKOZY-TRIAL.jpg",
+      "published_at": "2026-12-01 06:52",
+      "timestamp": 1796079153
+    },
+    {
+      "title": "陈吉宁骤然落马 胡春华为何急于表忠",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E9%99%88%E5%90%89%E5%AE%81%E9%AA%A4%E7%84%B6%E8%90%BD%E9%A9%AC-%E8%83%A1%E6%98%A5%E5%8D%8E%E4%B8%BA%E4%BD%95%E6%80%A5%E4%BA%8E%E8%A1%A8%E5%BF%A0",
+      "source": "法广中文",
+      "summary": "中共政治局委员、上海市委书记陈吉宁落马几天之后，曾任政治局委员，现任全国政协副主席的胡春华撰文向习近平表忠：“始终忠诚核心、拥戴核心”，句式颇有文革风，有人指这是为了自保，也有分析认为这是“寒蝉效应”…",
+      "image": "https://s.rfi.fr/media/display/63ddc5ae-0fe0-11ea-ac20-005056a99247/w:1024/p:16x9/2018-03-19t041047z_346560011_rc1f8d5baf50_rtrmadp_3_china-parliament_0.jpg",
+      "published_at": "2026-12-01 06:41",
+      "timestamp": 1796078519
+    },
+    {
+      "title": "这个节日有九件欧洲的礼物",
+      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch",
+      "summary": "在浏览消费设备的过道时, 我们发现了一些非常酷的欧洲口袋...",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2200759894.jpeg?resize=1200,794",
+      "published_at": "2026-12-01 06:40",
+      "timestamp": 1796078440
+    },
+    {
+      "title": "同位素加密 Llama 3.1 8B 每秒1.7个令牌",
+      "link": "https://bel.belfortlabs.com/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://bel.belfortlabs.com/ (中文(简体) ). 评论 URL:https://news.ycombinator.com/roble?id=5070749. .",
+      "image": "https://bel.belfortlabs.com/preview.png",
+      "published_at": "2026-12-01 06:27",
+      "timestamp": 1796077639
+    },
+    {
+      "title": "VOA今日焦点 (2026年11月30日) 特朗普总统建议以色列暂勿打击伊朗",
+      "link": "https://www.voachinese.com/a/voatoday-20261130/8229628.html",
+      "source": "美国之音中文",
+      "summary": "2026年11月30日《VOA今日焦点》重点新闻内容包括：特朗普总统建议以色列在组成新政府之前，不要打击伊朗；黄仁勋本星期将面对国会参众两院质询；英伟达宣布扩大国家安全与出口管制合规计划；金正恩将对中…",
+      "image": "https://gdb.voanews.com/5355bd41-eeea-4ffb-baf9-33d73da0306f_tv_b1_w800_h450.jpg",
+      "published_at": "2026-12-01 06:18",
+      "timestamp": 1796077094
+    },
+    {
+      "title": "《VOA今日焦点》音频",
+      "link": "https://www.voachinese.com/a/8224512.html",
+      "source": "美国之音中文",
+      "summary": "2026年11月30日《VOA今日焦点》重点新闻内容包括：特朗普总统建议以色列在组成新政府之前，不要打击伊朗；黄仁勋本星期将面对国会参众两院质询；英伟达宣布扩大国家安全与出口管制合规计划；金正恩将对中…",
+      "image": "https://gdb.voanews.com/6a7d48b2-87ec-4c72-e592-08df3f2283ee_w800_h450.jpg",
+      "published_at": "2026-12-01 06:00",
+      "timestamp": 1796076000
+    },
+    {
+      "title": "民主党准备国会拷问黄仁勋　共和党突缩小质询范围　情报委员会遭排除",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E6%B0%91%E4%B8%BB%E5%85%9A%E5%87%86%E5%A4%87%E5%9B%BD%E4%BC%9A%E6%8B%B7%E9%97%AE%E9%BB%84%E4%BB%81%E5%8B%8B-%E5%85%B1%E5%92%8C%E5%85%9A%E7%AA%81%E7%BC%A9%E5%B0%8F%E8%B4%A8%E8%AF%A2%E8%8C%83%E5%9B%B4-%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E9%81%AD%E6%8E%92%E9%99%A4",
+      "source": "法广中文",
+      "summary": "美国英伟达（Nvidia）执行长黄仁勋本周赴国会接受质询前，调查安排突然出现变化。众议院情报委员会将不再参与原定周二举行的闭门访谈，意味原本准备追问黄仁勋与涉嫌中国间谍黄乐关系的民主党首席议员海姆斯（…",
+      "image": "https://s.rfi.fr/media/display/6fa81740-deaf-11f1-8747-5f54d898a954/w:1024/p:16x9/2026-11-12T150514Z-697698982-RC2BNMAP0GJC-RTRMADP-3-NVIDIA-CEO.jpg",
+      "published_at": "2026-12-01 05:53",
+      "timestamp": 1796075589
+    },
+    {
+      "title": "拉加德预计欧元区今年经济增长将超预期 AI投资和公共支出提供支撑",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261130-%E6%8B%89%E5%8A%A0%E5%BE%B7%E9%A2%84%E8%AE%A1%E6%AC%A7%E5%85%83%E5%8C%BA%E4%BB%8A%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%B0%86%E8%B6%85%E9%A2%84%E6%9C%9F-ai%E6%8A%95%E8%B5%84%E5%92%8C%E5%85%AC%E5%85%B1%E6%94%AF%E5%87%BA%E6%8F%90%E4%BE%9B%E6%94%AF%E6%92%91",
+      "source": "法广中文",
+      "summary": "欧洲央行行长拉加德周一(11月30日）表示，受人工智能相关投资增长、制造业需求旺盛和公共支出增加带动，欧元区2026年经济增速有望超过欧洲央行此前的预期。",
+      "image": "https://s.rfi.fr/media/display/5635bf9c-ed05-11f1-b01c-2196f73d5710/w:1024/p:16x9/2026-11-30T144532Z-382057855-RC2EYOAUJXXF-RTRMADP-3-ECB-POLICY-LAGARDE.jpg",
+      "published_at": "2026-12-01 05:31",
+      "timestamp": 1796074267
+    },
+    {
+      "title": "Anthropic主动放慢AI新模型研发 延长六周强化安全评估",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261130-anthropic%E4%B8%BB%E5%8A%A8%E6%94%BE%E6%85%A2ai%E6%96%B0%E6%A8%A1%E5%9E%8B%E7%A0%94%E5%8F%91-%E5%BB%B6%E9%95%BF%E5%85%AD%E5%91%A8%E5%BC%BA%E5%8C%96%E5%AE%89%E5%85%A8%E8%AF%84%E4%BC%B0",
+      "source": "法广中文",
+      "summary": "美国人工智能初创公司Anthropic首席执行官阿莫迪周一（11月30日）透露，公司已主动放慢新一代人工智能模型的研发步伐，以留出更多时间检验模型的安全性，以及模型是否遵守预设的安全限制。",
+      "image": "https://s.rfi.fr/media/display/01322404-ed05-11f1-8a79-f9cf020caef6/w:1024/p:16x9/2026-11-25T180419Z-1823910203-RC21ROA79G57-RTRMADP-3-GLOBAL-MARKETS-RISKS.jpg",
+      "published_at": "2026-12-01 05:28",
+      "timestamp": 1796074123
+    },
+    {
+      "title": "写纸不再是信号",
+      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "source": "Hacker News",
+      "summary": "文章 URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ (中文(简体) ). 评论 URL :...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Flemire.me%2Fblog%2F2026%2F11%2F30%2Fwriting-a-paper-is-no-longer-a-signal%2F?w=600&h=338",
+      "published_at": "2026-12-01 05:27",
+      "timestamp": 1796074033
+    },
+    {
+      "title": "Usb2shell: 来自 USB 插件的 Linux 上的根",
+      "link": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://usb2shell.com/ (中文(简体) ). 评论 URL: https://news.ycombinator.com/robject?id=50706614 页面存档备份,存于互联网档案馆. 庞...",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fusb2shell.com%2F?w=600&h=338",
+      "published_at": "2026-12-01 05:26",
+      "timestamp": 1796073964
+    },
+    {
+      "title": "英伟达拟设合规主管向黄仁勋汇报 监督独立性受质疑",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261130-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8B%9F%E8%AE%BE%E5%90%88%E8%A7%84%E4%B8%BB%E7%AE%A1%E5%90%91%E9%BB%84%E4%BB%81%E5%8B%8B%E6%B1%87%E6%8A%A5-%E7%9B%91%E7%9D%A3%E7%8B%AC%E7%AB%8B%E6%80%A7%E5%8F%97%E8%B4%A8%E7%96%91",
+      "source": "法广中文",
+      "summary": "英伟达周一(11月30日）表示，新设的首席合规官将同时向首席执行官黄仁勋和董事会汇报。这一安排改变了原先经由委员会汇报的计划，在美国国会本周就相关问题展开质询前，引发外界对英伟达公司治理的担忧。黄仁勋…",
+      "image": "https://s.rfi.fr/media/display/779d745a-ed04-11f1-80f5-1991d4929b54/w:1024/p:16x9/2026-11-30T120009Z-1551650317-RC2Z28AXCDCA-RTRMADP-3-NVIDIA-CEO-COMPLIANCE.jpg",
+      "published_at": "2026-12-01 05:24",
+      "timestamp": 1796073892
+    },
+    {
+      "title": "特朗普将召集“和平委员会”推动落实加沙和平计划",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261130-%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E5%8F%AC%E9%9B%86-%E5%92%8C%E5%B9%B3%E5%A7%94%E5%91%98%E4%BC%9A-%E6%8E%A8%E5%8A%A8%E8%90%BD%E5%AE%9E%E5%8A%A0%E6%B2%99%E5%92%8C%E5%B9%B3%E8%AE%A1%E5%88%92",
+      "source": "法广中文",
+      "summary": "据白宫一名官员和一名接近谈判的消息人士透露，美国总统特朗普周一（11月30日）将会见其“和平委员会”的主要成员，推动落实加沙地带和平计划。",
+      "image": "https://s.rfi.fr/media/display/2469c3b0-ed04-11f1-9814-1991d4929b54/w:1024/p:16x9/2026-11-29T220102Z-490584481-RC29XOAFCQ2A-RTRMADP-3-USA-TRUMP.jpg",
+      "published_at": "2026-12-01 05:22",
+      "timestamp": 1796073753
+    },
+    {
+      "title": "OpenAI呼应Anthropic的呼声,",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "summary": "在安特罗皮克的\"达里奥·阿莫代\"(Dario Amodei)提出法律来节奏AI,OpenAI的\"萨姆·阿尔特曼\"(Sam Altman)和\"格雷格·布尔\"(Greg Br.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+      "published_at": "2026-12-01 05:17",
+      "timestamp": 1796073460
+    },
+    {
+      "title": "美国警告：中国加强监管 美企在华经营风险上升",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261130-%E7%BE%8E%E5%9B%BD%E8%AD%A6%E5%91%8A-%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1-%E7%BE%8E%E4%BC%81%E5%9C%A8%E5%8D%8E%E7%BB%8F%E8%90%A5%E9%A3%8E%E9%99%A9%E4%B8%8A%E5%8D%87",
+      "source": "法广中文",
+      "summary": "美国一名高级官员周一（11月30日）表示，北京今年出台一系列措施，加强对外国企业活动的管控，使中国市场对美国企业而言变得“风险更高”。",
+      "image": "https://s.rfi.fr/media/display/d8d5fae8-ed05-11f1-8198-1991d4929b54/w:1024/p:16x9/2026-11-25T135439Z-1707021412-RC21VOAK4F71-RTRMADP-3-USA-TRUMP-TARIFFS.jpg",
+      "published_at": "2026-12-01 05:17",
+      "timestamp": 1796073421
+    },
+    {
+      "title": "据报道,Nvidia正在考虑在Jensen Huang危机发生后对董事会进行`扫荡'修改。",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "source": "TechCrunch",
+      "summary": "芯片制造者报告决定对其板作大改变是在SC之后发生的. .",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750",
+      "published_at": "2026-12-01 04:59",
+      "timestamp": 1796072395
+    },
+    {
+      "title": "OpenAI的最新模式破解了历史之谜. 这是对未来的警告。",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "summary": "OpenAI的最新型号在一本匿名的1808年草图书后发现了一个晦涩的法国贵族.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+      "published_at": "2026-12-01 04:09",
+      "timestamp": 1796069368
+    },
+    {
+      "title": "群众-合作培训的AI",
+      "link": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.crowdgpt.net/ (中文(简体) ). 评论 URL:https://news.ycombinator.com/item?id=50705136 P.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.crowdgpt.net%2F?w=600&h=338",
+      "published_at": "2026-12-01 03:48",
+      "timestamp": 1796068081
+    },
+    {
+      "title": "显示 HN: 设备, Mac、 Windows 和 Linux 的免费开源 DAW",
+      "link": "https://devicedaw.github.io/",
+      "source": "Hacker News",
+      "summary": "文章 URL: https://devicedaw.github.io/ 页面存档备份,存于互联网档案馆. 评论 URL:https://news.ycombinator.com/roble?id=5070459.......",
+      "image": "https://devicedaw.github.io/assets/social-preview.png",
+      "published_at": "2026-12-01 03:18",
+      "timestamp": 1796066294
+    },
+    {
+      "title": "菲利普·伊曼纽尔·魏德曼死了",
+      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://www.reddit.com/r/localLLAMA/comments/1y9gsrf/philip emanuel weidmann developer .",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.reddit.com%2Fr%2FLocalLLaMA%2Fcomments%2F1y9gsrf%2Fphilip_emanuel_weidmann_developer_of_heretic%2F?w=600&h=338",
+      "published_at": "2026-12-01 03:15",
+      "timestamp": 1796066122
+    },
+    {
+      "title": "消息人士说,",
+      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "summary": "消息人士告诉TechCrunch Automattic在11月将30名员工放出北部,",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/wordpress-automattic-v2.jpg?resize=1200,800",
+      "published_at": "2026-12-01 03:14",
+      "timestamp": 1796066097
+    },
+    {
+      "title": "黄仁勋即将接受国会质询，英伟达宣布设立合规职位",
+      "link": "https://www.voachinese.com/a/jensen-huang-to-face-congressional-questioning-nvidia-announces-creation-of-compliance-positions-20261130/8229559.html",
+      "source": "美国之音中文",
+      "summary": "美国科技巨头英伟达(NVIDIA)共同创办人、总裁兼首席执行官黄仁勋(Jensen Huang)本星期将前来华盛顿，在国会接受备受瞩目的质询。英伟达星期一(11月30日)宣布加强该公司的国家安全与出口…",
+      "image": "https://gdb.voanews.com/4fcdff91-6fd5-4177-af00-28f1cd673d5e_w800_h450.jpg",
+      "published_at": "2026-12-01 02:59",
+      "timestamp": 1796065143
+    },
+    {
+      "title": "Netflix 将低纯度介质转化为带有GlowNet的制作级人类发展报告",
+      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "source": "Hacker News",
+      "summary": "文章 URL:https://netflixtechblog.com/how-netflix-turns-low-fidity-media-into-出品-等.",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnetflixtechblog.com%2Fhow-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?w=600&h=338",
+      "published_at": "2026-12-01 02:56",
+      "timestamp": 1796064997
+    },
+    {
+      "title": "俄罗斯对能源设施的打击导致乌克兰九个地区断电",
+      "link": "https://www.voachinese.com/a/russian-strikes-on-energy-sites-cause-blackouts-in-9-ukrainian-regions-20261130/8229514.html",
+      "source": "美国之音中文",
+      "summary": "乌克兰星期一(11月30日)有九个地区因俄罗斯连夜袭击当地的高压变电站而遭遇断电，此时正值寒冷的冬季降临之际。",
+      "image": "https://gdb.voanews.com/fb452b6e-10f0-4201-bb8d-b224425ac6bb_cx0_cy7_cw0_w800_h450.jpg",
+      "published_at": "2026-12-01 01:33",
+      "timestamp": 1796060015
+    },
+    {
+      "title": "英国表示,",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "source": "TechCrunch",
+      "summary": "英国首相安迪·伯纳姆告诉立法者,针对英国福利的黑客离开我......",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762",
+      "published_at": "2026-12-01 01:28",
+      "timestamp": 1796059704
+    },
+    {
+      "title": "新AI驱动的化学发现指明了通往\"外星人科学\"的道路.",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "summary": "Google和Molecule.one利用AI发现了一种与商业相关的化学反应,显示了p.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+      "published_at": "2026-12-01 01:00",
+      "timestamp": 1796058000
+    },
+    {
+      "title": "关于有争议的AI培训政策的谷歌回路",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch",
+      "summary": "反之是因为消费者倡导者的批评和一家律师事务所对Google的调查......",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "published_at": "2026-12-01 00:44",
+      "timestamp": 1796057081
+    },
+    {
+      "title": "特朗普欲深圳会晤金正恩落空不足两周，金正恩赴华国事访问",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261130-%E7%89%B9%E6%9C%97%E6%99%AE%E6%AC%B2%E6%B7%B1%E5%9C%B3%E4%BC%9A%E6%99%A4%E9%87%91%E6%AD%A3%E6%81%A9%E8%90%BD%E7%A9%BA%E4%B8%8D%E8%B6%B3%E4%B8%A4%E5%91%A8%EF%BC%8C%E9%87%91%E6%AD%A3%E6%81%A9%E8%B5%B4%E5%8D%8E%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE",
+      "source": "法广中文",
+      "summary": "中国和朝鲜官方30日证实了此前数小时韩国媒体根据各种迹象做出的猜测，朝鲜领导人金正恩30日下午启程，前往中国。根据中国外交部发言人郭嘉堃30日在例行记者会上的表述，金正恩应中国国家主席习近平之邀，对中…",
+      "image": "https://s.rfi.fr/media/display/e97dbb8c-63e0-11f1-ab7f-005056bfb2b6/w:1024/p:16x9/2026-06-09T022238Z-1965553583-RC2XPLALG040-RTRMADP-3-NORTHKOREA-CHINA.jpg",
+      "published_at": "2026-12-01 00:29",
+      "timestamp": 1796056182
+    },
+    {
+      "title": "Nvidia将芯片控制收紧,并有新的雇用和跟踪要求",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "summary": "\"我们期待着与国会和行政当局合作打击走私和转移用途,\".",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+      "published_at": "2026-12-01 00:15",
+      "timestamp": 1796055345
+    },
+    {
+      "title": "我爱我的孩子。 我讨厌亚马逊 我能换个科波吗?",
+      "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "source": "TechCrunch",
+      "summary": "几个月后,我终于可以离开亚马逊生态系统了 --",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/S8-KOBO-LIBRA-COLOUR-HERO-MARK-UPS-EN.jpg?resize=1200,800",
+      "published_at": "2026-12-01 00:05",
+      "timestamp": 1796054758
+    },
+    {
+      "title": "Anthropic 推迟了下一个AI模式,因为 Amodei 要求法律减缓边界",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "summary": "Anthropic已经推迟了6个星期的预训,但批评者说公司游说...",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+      "published_at": "2026-11-30 23:59",
+      "timestamp": 1796054385
+    },
+    {
+      "title": "大多数成年人宁愿退出社交媒体,也不愿遵守数字身份年龄检查",
+      "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "source": "TechCrunch",
+      "summary": "新的调查发现,成年人宁愿放弃他们的社交媒体账户,也不愿提供i.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/tiktok-age-check-2298273977.jpg?resize=1200,800",
+      "published_at": "2026-11-30 23:57",
+      "timestamp": 1796054266
+    },
+    {
+      "title": "英伟达加强海外芯片使用监管：海外数据中心客户必须接入特定系统，确保芯片地理位置可被追踪",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261130-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8A%A0%E5%BC%BA%E6%B5%B7%E5%A4%96%E8%8A%AF%E7%89%87%E4%BD%BF%E7%94%A8%E7%9B%91%E7%AE%A1-%E6%B5%B7%E5%A4%96%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%AE%A2%E6%88%B7%E5%BF%85%E9%A1%BB%E6%8E%A5%E5%85%A5%E7%89%B9%E5%AE%9A%E7%B3%BB%E7%BB%9F%EF%BC%8C%E7%A1%AE%E4%BF%9D%E8%8A%AF%E7%89%87%E5%9C%B0%E7%90%86%E4%BD%8D%E7%BD%AE%E5%8F%AF%E8%A2%AB%E8%BF%BD%E8%B8%AA",
+      "source": "法广中文",
+      "summary": "据法新社报道，英伟达周一（11月30日）宣布推出多项新措施，以加强对其芯片在海外使用情况的监控，防止相关产品被转运至中国境内使用。",
+      "image": "https://s.rfi.fr/media/display/386a56ea-eaa7-11f1-8a5c-174dac1c1bf0/w:1024/p:16x9/2026-11-25T152424Z-429014257-RC279IALKNBV-RTRMADP-3-GLOBAL-MARKETS-AI-CDS.jpg",
+      "published_at": "2026-11-30 23:52",
+      "timestamp": 1796053949
+    },
+    {
+      "title": "台湾的Gigabite表示,",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch",
+      "summary": "Gigabyte说,据说在中国发现的一款Nvidia AI服务器最初被运往马来西亚. .",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/06/tmsc-getty-ransomware-lockbit.jpg?resize=1200,863",
+      "published_at": "2026-11-30 23:45",
+      "timestamp": 1796053519
+    },
+    {
+      "title": "中国宣布对部分机器人及相关技术实施出口管制",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261130-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E9%83%A8%E5%88%86%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF%E5%AE%9E%E6%96%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+      "source": "法广中文",
+      "summary": "中国政府周一（11月30日）宣布，将对部分机器人及相关产品实施出口管制，以维护国家安全和国家利益。中国商务部和海关总署在联合声明中表示，这些措施适用于部分足式机器人、轮足机器人、机器人关节，以及相关软…",
+      "image": "https://s.rfi.fr/media/display/258d1eec-e438-11f1-884e-e56ab3dc0809/w:1024/p:16x9/2026-11-17T185627Z-748891650-RC2IPOAXZ8T3-RTRMADP-3-APEC-SUMMIT.jpg",
+      "published_at": "2026-11-30 23:36",
+      "timestamp": 1796052975
+    },
+    {
+      "title": "Apple Music的2026回放与新的 \" 全时重放 \" 仪表板同时推出",
+      "link": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "source": "TechCrunch",
+      "summary": "Apple Music Replay显著的到达领先于Spotify等竞争对手服务,它普及了这一年...",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/UPDATED_Apple-Music-Replay-26-redesign.png?resize=1200,675",
+      "published_at": "2026-11-30 23:30",
+      "timestamp": 1796052600
+    },
+    {
+      "title": "苹果罢工与新闻出版商打交道,让Siri AI更有用",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "summary": "由于其他AI公司因使用新闻内容而面临诉讼,",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
+      "published_at": "2026-11-30 23:05",
+      "timestamp": 1796051153
+    },
+    {
+      "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
+      "link": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "summary": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9a0/live/81466c20-ec9e-11f1-b49d-d3d9eece4b14.jpg",
+      "published_at": "2026-11-30 22:55",
+      "timestamp": 1796050533
+    },
+    {
+      "title": "国际刑警大会首度在香港召开 分析人士：港府欲借此粉饰太平、改善形象",
+      "link": "https://www.voachinese.com/a/interpol-general-assembly-convenes-in-hong-kong-for-first-time-20261130/8229448.html",
+      "source": "美国之音中文",
+      "summary": "国际刑警组织第94届全体大会星期一(11月30日)在香港湾仔会议展览中心开幕。在第一天的会议上，各成员一致通过追缉跨国骗款的“银色通缉令”。人权组织则关注，香港及中国滥用“红色通缉令”，跨境镇压异议人…",
+      "image": "https://gdb.voanews.com/26404091-f7ba-415e-bf96-a3495f4a537b_cx0_cy7_cw0_w800_h450.jpg",
+      "published_at": "2026-11-30 22:43",
+      "timestamp": 1796049839
+    },
+    {
+      "title": "台湾以诈骗风险为由，继续无限期封锁小红书平台",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261130-%E5%8F%B0%E6%B9%BE%E4%BB%A5%E8%AF%88%E9%AA%97%E9%A3%8E%E9%99%A9%E4%B8%BA%E7%94%B1%EF%BC%8C%E7%BB%A7%E7%BB%AD%E6%97%A0%E9%99%90%E6%9C%9F%E5%B0%81%E9%94%81%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%B9%B3%E5%8F%B0",
+      "source": "法广中文",
+      "summary": "台湾当局周一（11月30日）宣布，中国社交平台小红书将继续被无限期封锁，理由是该平台未能加强对用户的诈骗防护措施。该封锁措施自去年12月起实施，原定于本周四到期。近年来，台湾当局愈发担忧中国政府可能利…",
+      "image": "https://s.rfi.fr/media/display/d04e1386-ecc6-11f1-b755-f9cf020caef6/w:1024/p:16x9/AP25018024746680.jpg",
+      "published_at": "2026-11-30 22:04",
+      "timestamp": 1796047495
+    },
+    {
+      "title": "欧洲思想文化长廊:希腊:欧洲文化永不磨灭的光辉:希腊精神之一:历史学的诞生",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A/20261130-%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A-%E5%B8%8C%E8%85%8A-%E6%AC%A7%E6%B4%B2%E6%96%87%E5%8C%96%E6%B0%B8%E4%B8%8D%E7%A3%A8%E7%81%AD%E7%9A%84%E5%85%89%E8%BE%89-%E5%B8%8C%E8%85%8A%E7%B2%BE%E7%A5%9E%E4%B9%8B%E4%B8%80-%E5%8E%86%E5%8F%B2%E5%AD%A6%E7%9A%84%E8%AF%9E%E7%94%9F",
+      "source": "法广中文",
+      "summary": "当我们使用“希腊精神”这个表述时，我们头脑中涌现的内涵是极为丰富的。但凡人类精神领域所涉及的内容，例如神话、宗教、历史、政治、哲学、文学、艺术无一不在古代希腊世界获得了后世无法超越的成就。有些领域根本…",
+      "image": "https://s.rfi.fr/media/display/138ab518-760d-11f1-aac3-005056a97e36/w:1024/p:16x9/East-Facade-of-the-Parthenon-on-July-23-2019-%E4%BD%8D%E4%BA%8E%E9%9B%85%E5%85%B8%E5%8D%AB%E5%9F%8E%E7%9A%84%E5%B8%95%E7%89%B9%E5%86%9C%E7%A5%9E%E5%BA%99-%E6%98%AF%E4%B8%BA%E5%A5%B3%E7%A5%9E%E9%9B%85%E5%85%B8%E5%A8%9C%E8%80%8C%E5%BB%BA-%E5%AE%83%E6%98%AF%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E7%AC%A6%E5%8F%B7%E4%B9%8B%E4%B8%80.jpg",
+      "published_at": "2026-11-30 21:49",
+      "timestamp": 1796046572
+    },
+    {
+      "title": "台湾选举甫落幕，中国海警船再现，陆委会：不会动摇台湾对民主的坚持",
+      "link": "https://www.voachinese.com/a/taiwan-condemns-post-election-china-s-coastal-patrol-20261130/8229396.html",
+      "source": "美国之音中文",
+      "summary": "台湾当局星期一(11月30日)谴责中国海警船在台湾东岸的活动，中国海警局称这是“常态化执法巡查”，台湾政府指其行为违反国际法。两天前，台湾刚结束地方选举，陆委会官员呼吁北京尊重台湾选举结果，正视台湾主…",
+      "image": "https://gdb.voanews.com/01000000-0a00-0242-e794-08dc31681264_w800_h450.jpg",
+      "published_at": "2026-11-30 20:26",
+      "timestamp": 1796041590
+    },
+    {
+      "title": "巴黎上诉法院将就法前总统萨科齐利比亚政治献金案做出裁决",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261130-%E5%B7%B4%E9%BB%8E%E4%B8%8A%E8%AF%89%E6%B3%95%E9%99%A2%E5%B0%86%E5%B0%B1%E6%B3%95%E5%89%8D%E6%80%BB%E7%BB%9F%E8%90%A8%E7%A7%91%E9%BD%90%E5%88%A9%E6%AF%94%E4%BA%9A%E6%94%BF%E6%B2%BB%E7%8C%AE%E9%87%91%E6%A1%88%E5%81%9A%E5%87%BA%E8%A3%81%E5%86%B3",
+      "source": "法广中文",
+      "summary": "法国前总统萨科齐30日再次面对法国司法。巴黎上诉法院今天将对他就利比亚政治献金案一审判决提出的上诉做出裁决。这意味着这位现年71岁的前总统可能重返监狱。",
+      "image": "https://s.rfi.fr/media/display/274eac32-eca3-11f1-b832-f9cf020caef6/w:1024/p:16x9/AP26331446611177.jpg",
+      "published_at": "2026-11-30 20:17",
+      "timestamp": 1796041045
+    }
+  ]
+}
